@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv311/
+venv/
+
+# 模型与训练产物（体积大，不入库）
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+out-lora/
+out-m1-*/
+merged/
+merged-*/
+models/
+
+# 日志与临时文件
+*.log
+*.tmp
+.tmp/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

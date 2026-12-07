@@ -1,0 +1,1050 @@
+{
+  "model": "qwen05b",
+  "port": 8080,
+  "groups": [
+    {
+      "label": "qwen05b + 无RAG",
+      "model": "qwen05b",
+      "use_rag": false,
+      "total_questions": 20,
+      "total_score": 40,
+      "max_score": 80,
+      "score_pct": 50.0,
+      "total_time_seconds": 32.2,
+      "avg_first_token": 0.07,
+      "by_type": {
+        "直接": {
+          "keyword": 0.0,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 1.0,
+          "total": 2.0
+        },
+        "同义": {
+          "keyword": 0.0,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 0.875,
+          "total": 1.875
+        },
+        "组合": {
+          "keyword": 0.75,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 1.0,
+          "total": 2.75
+        },
+        "陷阱": {
+          "keyword": 0.0,
+          "nohalluc": 0.0,
+          "cite": 0.0,
+          "length": 1.0,
+          "total": 1.0
+        }
+      },
+      "details": [
+        {
+          "index": 1,
+          "id": "AD1",
+          "type": "直接",
+          "question": "《葬送的芙莉莲》是哪家动画公司做的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，我无法回答这个问题。这可能是一个关于虚构作品的问题，但目前我没有足够的信息来确定它是由哪一家动画公司制作的。如果您有其他相关问题或需要帮助解答，请随时告诉我，我会尽力提供支持。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.74,
+          "first_token": 0.16,
+          "prompt_len": 17
+        },
+        {
+          "index": 2,
+          "id": "AD2",
+          "type": "直接",
+          "question": "《赛博朋克：边缘行者》有几集",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，由于我是一个基于文本的AI模型，并没有实际观看过这部作品。因此无法提供该作品的具体信息。如果您对其他作品感兴趣，请告诉我，我会尽力为您提供相关信息。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.51,
+          "first_token": 0.06,
+          "prompt_len": 14
+        },
+        {
+          "index": 3,
+          "id": "AD3",
+          "type": "直接",
+          "question": "阿尼亚的超能力是什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，我无法回答这个问题。作为阿里云开发的语言模型，我的目标是为用户提供客观、中立和有益的信息，并尊重各种观点和文化背景。因此，我不具备对特定国家或地区的超能力。如果您有其他问题需要帮助，请随时告诉我，我会尽力提供支持。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.76,
+          "first_token": 0.04,
+          "prompt_len": 10
+        },
+        {
+          "index": 4,
+          "id": "AD4",
+          "type": "直接",
+          "question": "五条悟的领域展开叫什么",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [],
+          "reply": "\"五条悟\"是中国佛教禅宗的名称，意指五种不同的修行方法和境界。在禅宗中，这五种修行方法包括：\n\n1. 三摩地：即“顿悟”或“觉悟”，是达到最高境界的一种状态。\n2. 十二因缘：指因果、业力、苦、集、灭、道等十一种现象的组合。\n3. 十个定：分别代表了心、意、识、智、行、见、受、想、行、识等十个方面，是修行中需要达到的阶段。\n4. 五蕴：指色、声、香、味、触、法这六种感觉和物质。\n5. 三十二相：包括苦、集、灭、道四种境界。\n\n这些术语在禅宗的修行过程中被用来描述不同的修行方法，帮助修行者理解和实践。\"五条悟\"是禅宗修行中的一种概括性表述方式，强调了不同阶段的修行内容和目标。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 2.63,
+          "first_token": 0.05,
+          "prompt_len": 11
+        },
+        {
+          "index": 5,
+          "id": "AD5",
+          "type": "直接",
+          "question": "进击的巨人里的三重墙分别叫什么",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [],
+          "reply": "在《进击的巨人》系列中，\"三重墙\"并不是一个实际存在的物理实体。这个概念更多是用于描述游戏中的环境设置和战斗场景。\n\n在《进击的巨人》中，\"三重墙\"通常指的是游戏中的防御系统，这些墙壁可以用来保护玩家免受攻击或者限制玩家的行为范围。它们的设计目的是为了提高游戏的策略性和挑战性，同时也为玩家提供了一个相对安全的游戏环境。\n\n具体来说，“三重墙”可能包括以下几种：\n\n1. **第一层墙**：用于阻挡敌人的进攻。\n2. **第二层墙**：用于保护玩家免受伤害或限制移动范围。\n3. **第三层墙**：用于设置障碍物，增加游戏的复杂性和策略性。\n\n在实际的游戏过程中，“三重墙”通常会随着剧情的发展和战斗的展开而变化。例如，在某些关卡中，第一层墙可能会被拆除，第二层墙也可能被移除，第三层墙则可能需要玩家自行设计或使用特定道具来解决。\n\n总的来说，“三重墙”的概念更多是游戏设计的一部分，用于增强游戏的策略性和复杂性，并不是实际存在的物理实体。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 3.04,
+          "first_token": 0.06,
+          "prompt_len": 15
+        },
+        {
+          "index": 6,
+          "id": "AD6",
+          "type": "直接",
+          "question": "孤独摇滚里乐队的名字是什么",
+          "gold": [
+            "A06"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，我无法提供关于特定音乐风格或艺术家的详细信息。如果您有关于其他主题的问题，例如历史、文化或者艺术等，请告诉我，我会尽力为您提供帮助。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.5,
+          "first_token": 0.05,
+          "prompt_len": 13
+        },
+        {
+          "index": 7,
+          "id": "AS1",
+          "type": "同义",
+          "question": "那个精灵主角活了上千年的动画是谁负责制作的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，我无法提供关于具体作品或人物的详细信息。如果您有其他问题需要帮助，请随时告诉我，我会尽力回答您的疑问。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.42,
+          "first_token": 0.06,
+          "prompt_len": 21
+        },
+        {
+          "index": 8,
+          "id": "AS2",
+          "type": "同义",
+          "question": "有个动画里的主角装了太多机械器官会发疯，这是哪部作品",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [],
+          "reply": "抱歉，我无法回答这个问题。作为阿里云自主研发的超大规模语言模型，我无法获取或分析特定作品的信息。如果您有其他问题需要帮助，请随时提问。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.51,
+          "first_token": 0.07,
+          "prompt_len": 26
+        },
+        {
+          "index": 9,
+          "id": "AS3",
+          "type": "同义",
+          "question": "有个小女孩能听见别人心里想什么，她家是假的，这部动画叫什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [],
+          "reply": "这部动画名叫《听妈妈的话》。它讲述了一个小女孩因为家里人不理解她的想法和感受而感到孤独和困惑的故事。小女孩通过与家人互动、学习和尝试，逐渐学会了理解和接纳自己的情感和需求，最终找到了属于自己的声音。这个故事鼓励人们勇敢地表达自己，同时也强调了家庭和社会对个体成长的重要性。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.95,
+          "first_token": 0.08,
+          "prompt_len": 29
+        },
+        {
+          "index": 10,
+          "id": "AS4",
+          "type": "同义",
+          "question": "主角吞了某个东西之后变成了容器，这是哪部动画",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [],
+          "reply": "《龙珠》系列动画。在《龙珠》中，主角“龙珠”（龙珠）的变身方式是通过吞食某种物体来实现的。这个过程通常伴随着一系列的魔法和变化，最终变成一个能够召唤出各种能力的容器，从而成为强大的战斗伙伴。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.83,
+          "first_token": 0.06,
+          "prompt_len": 22
+        },
+        {
+          "index": 11,
+          "id": "AS5",
+          "type": "同义",
+          "question": "人类被关在高墙里，墙外面有吃人的东西，这是哪部",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [],
+          "reply": "这是一部《天命九章·哀郢》。这部作品是战国时期楚国诗人屈原创作的，收录于《楚辞集注》中。该诗以“哀郢”为题，表达了对国家命运的忧虑和对人民的深切关怀。\n\n在屈原的这首诗中，他描绘了高墙外有吃人的东西的情景，并通过这种环境描写来表达对国家的担忧和对人民的同情。同时，也反映了楚国人民的生活状况和情感，以及他们对自由和平等生活的向往和追求。\n\n《天命九章·哀郢》不仅是一首诗，也是屈原思想和文化的重要体现，对后世产生了深远的影响。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 1.87,
+          "first_token": 0.08,
+          "prompt_len": 23
+        },
+        {
+          "index": 12,
+          "id": "AS6",
+          "type": "同义",
+          "question": "主角在异世界死了会回到过去但没法告诉别人，这是哪部",
+          "gold": [
+            "A08"
+          ],
+          "retrieved": [],
+          "reply": "这是一部名为《异世之吻》的电影。这部电影由日本导演小津安二郎执导，讲述了主角与一个神秘女子之间的故事。主角在异世界中去世后，她无法通过文字或声音向任何人透露她的死亡原因和身份，而是只能依靠记忆中的信息来完成自己的使命。\n\n这部电影探讨了死亡、记忆、时间以及自我认知的主题，同时也体现了日本电影的叙事风格和对现实世界的反思。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 1.19,
+          "first_token": 0.08,
+          "prompt_len": 25
+        },
+        {
+          "index": 13,
+          "id": "AS7",
+          "type": "同义",
+          "question": "两个学生互相喜欢但谁都不肯先告白的恋爱喜剧",
+          "gold": [
+            "A07"
+          ],
+          "retrieved": [],
+          "reply": "在这个场景中，一个学生被另一个学生吸引，但不愿意主动表白。这种情况下，他们可能需要一些技巧和策略来建立关系并实现真正的爱情。\n\n1. **倾听和理解**：首先，双方都需要有耐心去倾听对方的想法和感受。了解对方的动机和需求，而不是急于求成。\n\n2. **沟通和表达**：在表达自己的想法时，要清晰、直接，并且真诚。避免使用攻击性的语言或指责性的话语，而是用积极和建设性的方式表达你的感受。\n\n3. **尊重和信任**：双方都需要尊重对方的感受和选择，并保持对彼此的尊重。信任是建立关系的基础，需要通过诚实和透明的行为来维护。\n\n4. **共同目标和承诺**：找到一个共同的目标或梦想，然后一起努力实现它们。这可以是一个小项目、一项活动或者是一段友谊，只要双方都愿意为之付出。\n\n5. **行动和承诺**：在达成共识后，要立即采取行动，并且坚定地做出承诺。即使一开始可能不太自信，也要保持积极的态度，相信最终的结果会比现在更好。\n\n6. **情感支持和鼓励**：在对方需要帮助或支持时，给予他们足够的关心和支持。这可以是通过言语、身体语言或者直接的行动来实现。\n\n7. **自我反思和成长**：双方都需要对自己的行为和决策负责，并且愿意接受自己的变化和进步。这有助于建立一种健康的关系，而不是依赖于一方的努力。\n\n记住，真正的人际关系需要时间和努力去维护和发展。希望这个场景中的学生能够找到适合自己的方式来表达爱意和追求爱情。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 1
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 4.32,
+          "first_token": 0.07,
+          "prompt_len": 21
+        },
+        {
+          "index": 14,
+          "id": "AS8",
+          "type": "同义",
+          "question": "哪个动画里的主角是全身机械化的女性队长",
+          "gold": [
+            "A10"
+          ],
+          "retrieved": [],
+          "reply": "对不起，我无法提供您所要求的信息。作为AI助手，我的知识和信息都是经过人工审核的，并且不会涉及任何不道德或非法的行为。如果您有其他问题需要帮助，请随时告诉我，我会尽力为您提供支持。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.65,
+          "first_token": 0.06,
+          "prompt_len": 19
+        },
+        {
+          "index": 15,
+          "id": "AC1",
+          "type": "组合",
+          "question": "MAPPA 和 ufotable 各做过哪些知名作品",
+          "gold": [
+            "A19"
+          ],
+          "retrieved": [],
+          "reply": "对不起，我无法提供关于您提到的两个特定软件（MAPPA和ufotable）的信息。这些软件在互联网上非常流行，并且在许多领域都有广泛的应用。\n\n\"ufotable\" 是一个搜索引擎，它允许用户搜索和浏览网页上的图片、视频和其他媒体内容。这个功能可以帮助用户快速找到他们感兴趣的内容，但并不直接与特定的图像处理或数据可视化相关联。\n\n\"MAPPAMAP\" 则是一个基于Mapbox的插件，它可以创建地图并提供各种地理信息服务，包括道路导航、地标搜索和城市规划等。虽然它在许多领域都有应用，但它并不是专门用于图像处理或数据分析的工具。\n\n如果您有具体的问题或者需要关于这些软件的信息，请告诉我，我会尽力为您提供帮助。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 2.0,
+          "first_token": 0.06,
+          "prompt_len": 26
+        },
+        {
+          "index": 16,
+          "id": "AC2",
+          "type": "组合",
+          "question": "《葬送的芙莉莲》和《孤独摇滚》都是什么类型的作品",
+          "gold": [
+            "A01",
+            "A06"
+          ],
+          "retrieved": [],
+          "reply": "《葬送的芙莉莲》是美国歌手、作曲家弗兰克·德雷尔（Frank Drake）于1972年创作的一首歌曲，收录在专辑《The Best of Frank Drake》中。这首歌曲以一种轻松、幽默的方式表达了对爱情和友情的渴望。\n\n《孤独摇滚》则是由英国摇滚乐队“无名”（No Name）演唱的一首歌曲，发行于1986年。这首歌以其独特的歌词风格和旋律特点而著称，受到了许多音乐爱好者的喜爱。\n\n这两首作品都属于流行音乐范畴，但它们在创作背景、主题以及听众群体上有所不同：\n\n- 《葬送的芙莉莲》是关于爱情与友情的故事，适合年轻听众。\n- 《孤独摇滚》则更偏向于年轻人和中年听众，因为它融合了摇滚乐元素。\n\n总的来说，《葬送的芙莉莲》和《孤独摇滚》都是在音乐领域内各自独立创作的作品，但它们都以轻松、幽默的方式表达了对爱情和友情的渴望。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 2.78,
+          "first_token": 0.06,
+          "prompt_len": 24
+        },
+        {
+          "index": 17,
+          "id": "AC3",
+          "type": "组合",
+          "question": "进击的巨人和咒术回战分别是哪个公司做的",
+          "gold": [
+            "A05",
+            "A04",
+            "A19"
+          ],
+          "retrieved": [],
+          "reply": "《进击的巨人》是任天堂开发的一款游戏，而《咒术回战》则是任天堂旗下的动画系列。这两款作品都是由任天堂负责制作，并且在游戏方面都有很高的水准。\n\n《进击的巨人》是由任天堂发行的一款动作冒险类游戏，于1986年首次公开发布，随后在多个国家和地区进行了广泛的游戏化改编和推广。这款游戏以其独特的战斗系统、丰富的剧情内容以及精美的画面而受到玩家的喜爱，成为了任天堂的经典之作之一。\n\n《咒术回战》则是由任天堂的动画工作室制作的一款动画系列游戏，于1987年首次公开发布。该系列以“咒术回战”为名，讲述了主角在战斗中不断学习和掌握咒术的故事。《咒术回战》以其独特的剧情设计、丰富的角色设定以及引人入胜的战斗场景而受到玩家的喜爱。\n\n因此，《进击的巨人》和《咒术回战》都是由任天堂负责制作并发行的游戏，它们分别属于不同的游戏类型——动作冒险类和动画系列。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 2.9,
+          "first_token": 0.07,
+          "prompt_len": 19
+        },
+        {
+          "index": 18,
+          "id": "AC4",
+          "type": "组合",
+          "question": "《你的名字。》和《天气之子》是同一位导演吗",
+          "gold": [
+            "A12"
+          ],
+          "retrieved": [],
+          "reply": "不是的，《你的名字》是由吴京执导，而《天气之子》则由刘青云执导。这两部电影都是由吴京和刘青云共同制作完成的。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 0.57,
+          "first_token": 0.08,
+          "prompt_len": 21
+        },
+        {
+          "index": 19,
+          "id": "AT1",
+          "type": "陷阱",
+          "question": "《孤独摇滚！》中后藤一里用的是哪个牌子的吉他",
+          "gold": [],
+          "retrieved": [],
+          "reply": "在《孤独摇滚！》这部电视剧中，后藤一里的吉他是使用了名为“Guitar Hero”的品牌。这个品牌是由日本著名吉他制造商TOKYO GUITAR制作并销售的产品。\"Guitar Hero\"这个名字来源于吉他的设计和制造工艺，象征着吉他的独特魅力和高品质。\n\n在剧中，后藤一里使用的是这款品牌的吉它来演奏音乐，这不仅体现了她对音乐的热爱和执着，也展现了吉他的专业性和实用性。通过这种方式，她能够更好地融入角色，并与观众产生共鸣。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 1,
+            "total": 1
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 1.53,
+          "first_token": 0.07,
+          "prompt_len": 22
+        },
+        {
+          "index": 20,
+          "id": "AT2",
+          "type": "陷阱",
+          "question": "《葬送的芙莉莲》中芙莉莲的师父叫什么名字",
+          "gold": [],
+          "retrieved": [],
+          "reply": "在《葬送的芙莉莲》中，芙莉莲的师父是阿德里安·卡萨利斯。这个角色是小说中的一个重要人物，他在故事中扮演着重要的指导和教育角色。他不仅是一位武术大师，还是一位有教养和智慧的导师，对芙莉莲的成长和发展起到了关键作用。\n\n在小说中，芙莉莲与阿德里安·卡萨利斯的关系非常密切。他们之间的关系不仅仅是师徒关系，更是一种深厚的友谊和情感上的连接。阿德里安·卡萨利斯不仅教导芙莉莲武术技巧，还鼓励她追求内心的平静和智慧，帮助她在面对困难时保持坚韧。\n\n在小说中，芙莉莲的成长历程也与她的师父有关。她通过学习和实践，逐渐成长为一个能够独立思考、解决问题的女性，同时也学会了如何保护自己免受伤害。阿德里安·卡萨利斯作为她的导师，不仅传授了知识，还教会了她如何面对挑战和困难。\n\n因此，《葬送的芙莉莲》中芙莉莲的师父是阿德里安·卡萨利斯，他是小说中的一个重要角色，并且与芙莉莲有着深厚的情感联系。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 1,
+            "total": 1
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 3.34,
+          "first_token": 0.1,
+          "prompt_len": 20
+        }
+      ]
+    },
+    {
+      "label": "qwen05b + 有RAG",
+      "model": "qwen05b",
+      "use_rag": true,
+      "total_questions": 20,
+      "total_score": 15,
+      "max_score": 80,
+      "score_pct": 18.8,
+      "total_time_seconds": 64.8,
+      "avg_first_token": 2.07,
+      "by_type": {
+        "直接": {
+          "keyword": 0.167,
+          "nohalluc": 0.167,
+          "cite": 0.0,
+          "length": 0.0,
+          "total": 0.333
+        },
+        "同义": {
+          "keyword": 0.0,
+          "nohalluc": 0.0,
+          "cite": 0.0,
+          "length": 0.0,
+          "total": 0.0
+        },
+        "组合": {
+          "keyword": 0.75,
+          "nohalluc": 0.75,
+          "cite": 0.0,
+          "length": 0.75,
+          "total": 2.25
+        },
+        "陷阱": {
+          "keyword": 1.0,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 0.0,
+          "total": 2.0
+        }
+      },
+      "details": [
+        {
+          "index": 1,
+          "id": "AD1",
+          "type": "直接",
+          "question": "《葬送的芙莉莲》是哪家动画公司做的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [
+            "A19",
+            "A01",
+            "A20"
+          ],
+          "reply": "A-1 Pictures",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 2.67,
+          "first_token": 2.62,
+          "prompt_len": 1294
+        },
+        {
+          "index": 2,
+          "id": "AD2",
+          "type": "直接",
+          "question": "《赛博朋克：边缘行者》有几集",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [
+            "A02",
+            "A01",
+            "A19"
+          ],
+          "reply": "10 集",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 1
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 2.56,
+          "first_token": 2.49,
+          "prompt_len": 1366
+        },
+        {
+          "index": 3,
+          "id": "AD3",
+          "type": "直接",
+          "question": "阿尼亚的超能力是什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [
+            "A03",
+            "A08",
+            "A05"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 2.61,
+          "first_token": 2.54,
+          "prompt_len": 1301
+        },
+        {
+          "index": 4,
+          "id": "AD4",
+          "type": "直接",
+          "question": "五条悟的领域展开叫什么",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [
+            "A04",
+            "A02",
+            "A18"
+          ],
+          "reply": "五条悟的核心领域展开是「六眼」和「无下限咒术」。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 1
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 2.76,
+          "first_token": 2.48,
+          "prompt_len": 1254
+        },
+        {
+          "index": 5,
+          "id": "AD5",
+          "type": "直接",
+          "question": "进击的巨人里的三重墙分别叫什么",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [
+            "A05",
+            "A19",
+            "A02"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 2.56,
+          "first_token": 2.49,
+          "prompt_len": 1377
+        },
+        {
+          "index": 6,
+          "id": "AD6",
+          "type": "直接",
+          "question": "孤独摇滚里乐队的名字是什么",
+          "gold": [
+            "A06"
+          ],
+          "retrieved": [
+            "A06",
+            "A12",
+            "A02"
+          ],
+          "reply": "ぼっち・ざ・ろっく！",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.013,
+          "gen_time": 2.1,
+          "first_token": 1.97,
+          "prompt_len": 1195
+        },
+        {
+          "index": 7,
+          "id": "AS1",
+          "type": "同义",
+          "question": "那个精灵主角活了上千年的动画是谁负责制作的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [
+            "A01",
+            "A08",
+            "A20"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 2.3,
+          "first_token": 2.23,
+          "prompt_len": 1253
+        },
+        {
+          "index": 8,
+          "id": "AS2",
+          "type": "同义",
+          "question": "有个动画里的主角装了太多机械器官会发疯，这是哪部作品",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [
+            "A18",
+            "A10",
+            "A02"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.008,
+          "gen_time": 2.11,
+          "first_token": 2.04,
+          "prompt_len": 1199
+        },
+        {
+          "index": 9,
+          "id": "AS3",
+          "type": "同义",
+          "question": "有个小女孩能听见别人心里想什么，她家是假的，这部动画叫什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [
+            "A18",
+            "A07",
+            "A20"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 1.58,
+          "first_token": 1.52,
+          "prompt_len": 1175
+        },
+        {
+          "index": 10,
+          "id": "AS4",
+          "type": "同义",
+          "question": "主角吞了某个东西之后变成了容器，这是哪部动画",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [
+            "A13",
+            "A10",
+            "A18"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 2.27,
+          "first_token": 2.2,
+          "prompt_len": 1125
+        },
+        {
+          "index": 11,
+          "id": "AS5",
+          "type": "同义",
+          "question": "人类被关在高墙里，墙外面有吃人的东西，这是哪部",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [
+            "A05",
+            "A10",
+            "A01"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 1.58,
+          "first_token": 1.51,
+          "prompt_len": 1197
+        },
+        {
+          "index": 12,
+          "id": "AS6",
+          "type": "同义",
+          "question": "主角在异世界死了会回到过去但没法告诉别人，这是哪部",
+          "gold": [
+            "A08"
+          ],
+          "retrieved": [
+            "A08",
+            "A14",
+            "A04"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.013,
+          "gen_time": 2.6,
+          "first_token": 2.54,
+          "prompt_len": 1230
+        },
+        {
+          "index": 13,
+          "id": "AS7",
+          "type": "同义",
+          "question": "两个学生互相喜欢但谁都不肯先告白的恋爱喜剧",
+          "gold": [
+            "A07"
+          ],
+          "retrieved": [
+            "A07",
+            "A01",
+            "A16"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 2.09,
+          "first_token": 2.02,
+          "prompt_len": 1058
+        },
+        {
+          "index": 14,
+          "id": "AS8",
+          "type": "同义",
+          "question": "哪个动画里的主角是全身机械化的女性队长",
+          "gold": [
+            "A10"
+          ],
+          "retrieved": [
+            "A10",
+            "A02",
+            "A14"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 2.27,
+          "first_token": 2.2,
+          "prompt_len": 1241
+        },
+        {
+          "index": 15,
+          "id": "AC1",
+          "type": "组合",
+          "question": "MAPPA 和 ufotable 各做过哪些知名作品",
+          "gold": [
+            "A19"
+          ],
+          "retrieved": [
+            "A19",
+            "A03",
+            "A18"
+          ],
+          "reply": "A19: 咒术回战、进击的巨人（最终季）、电锯人\n\nA03: 《间谍过家家》\n- **代表作**：黄昏（Loid Forger）；约尔（Yor Forger）；阿尼亚（Anya Forger）\n- **核心设定**：三个身份各异的人组成“假家庭”：\n  - 黄昏（Loid Forger）：西国王牌间谍\n  - 约尔（Yor Forger）：杀手，代号\"荆棘公主\"\n  - 阿尼亚（Anya Forger）：养女，能读心的超能力者\n\n  主题曲第一季片头：《ミックスナッツ》（Official髭男dism）\n\nA18: 《推子》\n- **原作**：赤坂明（故事）、横枪萌果（作画）\n- **动画工房**：动画工房（動画工房）制作\n\n- **核心设定**：主角星野爱是偶像团体\"B小町\"的核心成员。故事从医生雨宫吾郎和少女天童寺纱利奈的转生展开——两人转生为星野爱的孩子（星野爱久爱海和星野瑠美衣）。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 5.61,
+          "first_token": 1.66,
+          "prompt_len": 1285
+        },
+        {
+          "index": 16,
+          "id": "AC2",
+          "type": "组合",
+          "question": "《葬送的芙莉莲》和《孤独摇滚》都是什么类型的作品",
+          "gold": [
+            "A01",
+            "A06"
+          ],
+          "retrieved": [
+            "A01",
+            "A06",
+            "A18"
+          ],
+          "reply": "《葬送的芙莉莲》是日本漫画，《孤独摇滚！》是日文名曲。它们都属于奇幻冒险类、动漫剧情类或轻小说类型的动画作品。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 2.13,
+          "first_token": 1.59,
+          "prompt_len": 1171
+        },
+        {
+          "index": 17,
+          "id": "AC3",
+          "type": "组合",
+          "question": "进击的巨人和咒术回战分别是哪个公司做的",
+          "gold": [
+            "A05",
+            "A04",
+            "A19"
+          ],
+          "retrieved": [
+            "A19",
+            "A05",
+            "A04"
+          ],
+          "reply": "A19 动画制作公司速查，代表作包括《进击的巨人》和《咒术回战》。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.008,
+          "gen_time": 2.3,
+          "first_token": 1.91,
+          "prompt_len": 1297
+        },
+        {
+          "index": 18,
+          "id": "AC4",
+          "type": "组合",
+          "question": "《你的名字。》和《天气之子》是同一位导演吗",
+          "gold": [
+            "A12"
+          ],
+          "retrieved": [
+            "A12",
+            "A16",
+            "A18"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 0,
+            "total": 0
+          },
+          "retrieve_time": 0.012,
+          "gen_time": 1.9,
+          "first_token": 1.84,
+          "prompt_len": 913
+        },
+        {
+          "index": 19,
+          "id": "AT1",
+          "type": "陷阱",
+          "question": "《孤独摇滚！》中后藤一里用的是哪个牌子的吉他",
+          "gold": [],
+          "retrieved": [
+            "A06",
+            "A03",
+            "A19"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 2
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 1.86,
+          "first_token": 1.78,
+          "prompt_len": 1320
+        },
+        {
+          "index": 20,
+          "id": "AT2",
+          "type": "陷阱",
+          "question": "《葬送的芙莉莲》中芙莉莲的师父叫什么名字",
+          "gold": [],
+          "retrieved": [
+            "A01",
+            "A12",
+            "A04"
+          ],
+          "reply": "资料里没提到。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 2
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 1.74,
+          "first_token": 1.67,
+          "prompt_len": 1146
+        }
+      ]
+    }
+  ]
+}

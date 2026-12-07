@@ -1,0 +1,1050 @@
+{
+  "model": "qwen70b",
+  "port": 8082,
+  "groups": [
+    {
+      "label": "qwen70b + 无RAG",
+      "model": "qwen70b",
+      "use_rag": false,
+      "total_questions": 20,
+      "total_score": 43,
+      "max_score": 80,
+      "score_pct": 53.8,
+      "total_time_seconds": 381.7,
+      "avg_first_token": 0.56,
+      "by_type": {
+        "直接": {
+          "keyword": 0.167,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 1.0,
+          "total": 2.167
+        },
+        "同义": {
+          "keyword": 0.25,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 0.875,
+          "total": 2.125
+        },
+        "组合": {
+          "keyword": 1.0,
+          "nohalluc": 1.0,
+          "cite": 0.0,
+          "length": 0.75,
+          "total": 2.75
+        },
+        "陷阱": {
+          "keyword": 0.0,
+          "nohalluc": 0.0,
+          "cite": 0.0,
+          "length": 1.0,
+          "total": 1.0
+        }
+      },
+      "details": [
+        {
+          "index": 1,
+          "id": "AD1",
+          "type": "直接",
+          "question": "《葬送的芙莉莲》是哪家动画公司做的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [],
+          "reply": "《葬送的芙莉莲》（日语：葬送されたフリーレ，英语：Freyre）是由日本动画公司A-1 Pictures制作的。这部作品改编自同名轻小说，是一部以架空的欧洲为背景的幻想题材作品。A-1 Pictures是一家知名的日本动画制作公司，参与制作过多部受欢迎的作品。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 10.01,
+          "first_token": 0.86,
+          "prompt_len": 17
+        },
+        {
+          "index": 2,
+          "id": "AD2",
+          "type": "直接",
+          "question": "《赛博朋克：边缘行者》有几集",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [],
+          "reply": "《赛博朋克：边缘行者》（Edgerunners）是Netflix制作的一部原创动画系列，改编自《赛博朋克2077》的同名短片。该系列目前共包含6集，每集大约40分钟。这个系列以独特的艺术风格和深邃的世界观吸引了众多粉丝。请注意，由于动画系列的集数可能会有变动，建议通过官方渠道获取最新信息。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 11.62,
+          "first_token": 0.46,
+          "prompt_len": 14
+        },
+        {
+          "index": 3,
+          "id": "AD3",
+          "type": "直接",
+          "question": "阿尼亚的超能力是什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [],
+          "reply": "在您提供的信息中，并没有提到“阿尼亚”这个角色及其超能力。如果您是在询问某个特定作品或故事中的角色，请提供更多的背景信息或具体来源，这样我才能更准确地回答您的问题。如果您是创造了一个新的角色，并赋予了他超能力，那么您可以根据自己的想象设定他的超能力，比如心灵感应、瞬间移动、治愈能力等。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 10.21,
+          "first_token": 0.37,
+          "prompt_len": 10
+        },
+        {
+          "index": 4,
+          "id": "AD4",
+          "type": "直接",
+          "question": "五条悟的领域展开叫什么",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [],
+          "reply": "五条悟是《死神》（Bleach）这部漫画及其衍生作品中的角色，他是死神部门13中的成员，擅长使用“领域”能力。五条悟的领域展开被称为“无限尽领域”（無限尽領域，Mugenjō Ryouiki），这个领域能够使他在一定范围内变得几乎无法被攻击，同时还能对敌人造成持续的伤害。这个能力是五条悟的重要战斗手段之一。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 12.42,
+          "first_token": 0.41,
+          "prompt_len": 11
+        },
+        {
+          "index": 5,
+          "id": "AD5",
+          "type": "直接",
+          "question": "进击的巨人里的三重墙分别叫什么",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [],
+          "reply": "在《进击的巨人》这部作品中，三重墙分别被称为外壁、中壁和内壁。每一重墙都有其独特的名字和象征意义：\n\n1. **外壁（外の壁）**：最外侧的一重墙，也是最靠近自然界的那一重，它保护着人类免受巨人的侵袭，是人类生存的最后防线。外壁的防御设施最为坚固。\n\n2. **中壁（中の壁）**：位于外壁和内壁之间的一重墙，是三重墙中的一层，同样承担着重要的防御功能。中壁的防御设施也相当坚固，但相对于外壁来说，它的防御能力稍弱一些。\n\n3. **内壁（内の壁）**：最内侧的一重墙，也是三重墙中距离人类居住区最近的一重。内壁不仅承担着防御巨人的任务，还保护着人类社会的核心区域，包括王都等重要设施。内壁的防御设施同样坚固，但相对于外壁和中壁来说，它的防御能力可能稍弱一些。\n\n每一重墙都有其独特的防御设施和象征意义，在故事中扮演着重要的角色。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 31.72,
+          "first_token": 0.44,
+          "prompt_len": 15
+        },
+        {
+          "index": 6,
+          "id": "AD6",
+          "type": "直接",
+          "question": "孤独摇滚里乐队的名字是什么",
+          "gold": [
+            "A06"
+          ],
+          "retrieved": [],
+          "reply": "《孤独摇滚》（原名《Stranger Things》）是一部由Netflix制作的科幻惊悚剧集，不是一部音乐作品，因此没有乐队名称。不过，这部剧集中的角色们确实喜欢听摇滚音乐，特别是80年代的摇滚音乐。如果你是在问剧中角色们喜欢的乐队，那么可能会提到的乐队包括Joy Division、The Cure、Depeche Mode等。这些乐队的音乐风格和《孤独摇滚》的设定相符合，80年代的背景也是剧中一个重要的元素。如果你有更具体的情节或角色问题，欢迎继续提问！",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 15.72,
+          "first_token": 0.4,
+          "prompt_len": 13
+        },
+        {
+          "index": 7,
+          "id": "AS1",
+          "type": "同义",
+          "question": "那个精灵主角活了上千年的动画是谁负责制作的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [],
+          "reply": "要回答这个问题，我们需要具体知道是哪一部动画作品。精灵题材的动画有很多，比如《霍比特人》、《指环王》、《精灵宝可梦》等，但这些作品的主角是否是精灵且活了上千年，需要进一步确认。如果能提供更具体的作品名称，我可以帮助查找该动画的制作公司。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 10.01,
+          "first_token": 0.51,
+          "prompt_len": 21
+        },
+        {
+          "index": 8,
+          "id": "AS2",
+          "type": "同义",
+          "question": "有个动画里的主角装了太多机械器官会发疯，这是哪部作品",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [],
+          "reply": "这个描述听起来像是《攻壳机动队》（Ghost in the Shell）系列中的一个情节。在《攻壳机动队》中，主角草薙素子（Motoko Kusanagi）体内装有大量的机械部件和电子设备，这些机械部件在一定程度上扩展了她的身体机能和认知能力。虽然原著中并没有直接描述素子因为装了太多机械器官而发疯的情节，但确实探讨了机械与人类意识结合后可能带来的伦理和心理问题。\n\n不过，具体到主角因为装了太多机械器官而发疯的情节，可能是指其他作品中的情节。您描述的情节也可能出现在其他科幻作品中，比如《机械战警》（RoboCop）系列或《攻壳机动队》衍生作品中的一些情节。如果能提供更多细节，可能会更容易找到具体的作品。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 22.55,
+          "first_token": 0.66,
+          "prompt_len": 26
+        },
+        {
+          "index": 9,
+          "id": "AS3",
+          "type": "同义",
+          "question": "有个小女孩能听见别人心里想什么，她家是假的，这部动画叫什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [],
+          "reply": "根据你的描述，这个情节听起来像是一个充满奇幻色彩的故事。不过，具体到某一部动画片，信息可能不够明确。能够听到别人心里想什么的情节在动画中并不罕见，但结合“家是假的”这一设定，可能更偏向于一个特定的故事背景或情节发展。\n\n一个可能的参考是《心灵奇旅》（Soul），虽然这部电影的主角并不是小女孩，但其中涉及到了心灵的探索和理解他人内心的想法。不过，这部电影中的设定与“家是假的”这一情节并不直接相关。\n\n如果你能提供更多细节或具体的设定，可能会更容易找到符合描述的动画片。另外，也有可能是某个原创故事或尚未公开的作品。如果你有具体的来源或更多的细节，欢迎分享，这样我可以帮助你更准确地找到答案。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 21.41,
+          "first_token": 0.67,
+          "prompt_len": 29
+        },
+        {
+          "index": 10,
+          "id": "AS4",
+          "type": "同义",
+          "question": "主角吞了某个东西之后变成了容器，这是哪部动画",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [],
+          "reply": "这个描述听起来像是《进击的巨人》（Attack on Titan）中的一个场景。在《进击的巨人》中，有些角色会吞下“立体机动装置”，这使得他们能够在外壳中移动，但这种“外壳”并不是真正意义上的容器。不过，如果是指某个角色被某种力量或物质变成容器，那么可能是指《进击的巨人》中的一些特殊事件，比如某些角色被“巨人的力量”影响后，身体发生了奇怪的变化，但这并不是直接吞食某个东西变成容器。\n\n如果描述中的“变成容器”是指某个角色的身体内部被某种力量或物质占据，那么可能需要更具体的描述来确定是哪部作品。能否提供更多的细节或背景信息呢？这样我可以更准确地帮助你。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 20.54,
+          "first_token": 0.56,
+          "prompt_len": 22
+        },
+        {
+          "index": 11,
+          "id": "AS5",
+          "type": "同义",
+          "question": "人类被关在高墙里，墙外面有吃人的东西，这是哪部",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [],
+          "reply": "这个描述听起来像是一个充满隐喻的情景，可能来源于多种文学作品或电影。如果是在一个具体的作品中看到这样的描述，可能是指《饥饿游戏》（The Hunger Games）系列中的场景。在该系列中，人类被关在一个名为“贡纳尔区”（The Hunger Games）的竞技场中，外面的世界充满了危险和未知，而“吃人的东西”可以被理解为各种自然和人为的威胁。\n\n不过，这样的描述也可能出现在其他文学作品或电影中，具体作品需要更多的信息来确定。如果你能提供更多的上下文或细节，我可以帮助你找到更准确的答案。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 17.11,
+          "first_token": 0.69,
+          "prompt_len": 23
+        },
+        {
+          "index": 12,
+          "id": "AS6",
+          "type": "同义",
+          "question": "主角在异世界死了会回到过去但没法告诉别人，这是哪部",
+          "gold": [
+            "A08"
+          ],
+          "retrieved": [],
+          "reply": "这种情况听起来像是《全职高手》中的一部分设定，但更符合的是《死神》（Bleach）中的一种设定。在《死神》中，主角黑崎一护在死后的世界（尸魂界）中死亡，可以回到人间界，但不能直接告诉别人。不过，这种情况更常见于《死神》中角色死后返回人间界的情节，而不是主角直接死亡并返回过去。\n\n《全职高手》中的设定更像是主角在游戏中的角色死亡后，可以回到现实世界，但不能直接告诉其他人。不过，根据你的描述，这更接近于《死神》的设定，但《死神》中的角色是通过死后的世界返回人间界的，而不是直接回到过去。\n\n如果你描述的设定更具体，可能能帮助我找到更准确的作品。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 22.12,
+          "first_token": 0.61,
+          "prompt_len": 25
+        },
+        {
+          "index": 13,
+          "id": "AS7",
+          "type": "同义",
+          "question": "两个学生互相喜欢但谁都不肯先告白的恋爱喜剧",
+          "gold": [
+            "A07"
+          ],
+          "retrieved": [],
+          "reply": "这样的情节设定非常有趣，可以用来创作一个温馨又幽默的短剧或电影。以下是一些创意点子，可以帮助构建这个故事：\n\n1. **设定背景**：可以设定在一个校园环境中，两个学生在一个充满活力的大学里相遇，他们可能在同一个社团、同一门课或者只是偶然的相遇。这样的背景可以增加故事的真实感和共鸣。\n\n2. **性格设定**：一个学生可能比较害羞，而另一个学生则比较开朗。害羞的学生可能总是担心自己的告白会被拒绝，而开朗的学生则可能觉得告白是一件很简单的事情。这种性格上的对比可以增加故事的戏剧性。\n\n3. **误会与幽默**：可以设置一些误会，比如他们互相以为对方已经有了喜欢的人，或者他们之间的互动总是被误解。这些误会可以带来很多幽默的场景。\n\n4. **共同目标**：可以设定一个共同的目标，比如参加一个校园活动或比赛，这样可以让他们有更多的机会在一起，同时也为故事增加一些紧张感。\n\n5. **告白的方式**：可以设计一些创意的方式来表达爱意，比如写一封情书、制作一个视频、或者通过朋友传递信息。这些方式可以增加故事的趣味性。\n\n6. **友情与成长**：在这个过程中，他们之间的友情也会逐渐加深，最终克服害羞，勇敢地表达自己的感情。这个过程可以展示人物的成长和变化。\n\n7. **结局**：可以有一个温馨的结局，比如他们终于鼓起勇气告白，发现对方也有同样的感觉，从而开始一段美好的恋情。\n\n这样的设定不仅能够展现年轻人的纯真和勇敢，还能通过幽默和误会增加故事的吸引力。希望这些建议能帮助你",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 44.72,
+          "first_token": 0.62,
+          "prompt_len": 21
+        },
+        {
+          "index": 14,
+          "id": "AS8",
+          "type": "同义",
+          "question": "哪个动画里的主角是全身机械化的女性队长",
+          "gold": [
+            "A10"
+          ],
+          "retrieved": [],
+          "reply": "全身机械化的女性队长这一描述符合动画《攻壳机动队》（Ghost in the Shell）中的主角草薙素子。草薙素子是日本漫画家士郎正宗的原作中以及押井守导演的同名电影和后续系列中的重要角色，她是公安九课的课长，身体大部分被机械所替代，拥有极高的智能和战斗能力。这部作品在科幻、动画领域有着重要的地位。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 12.4,
+          "first_token": 0.53,
+          "prompt_len": 19
+        },
+        {
+          "index": 15,
+          "id": "AC1",
+          "type": "组合",
+          "question": "MAPPA 和 ufotable 各做过哪些知名作品",
+          "gold": [
+            "A19"
+          ],
+          "retrieved": [],
+          "reply": "MAPPA 和 ufotable 都是日本知名的动画制作公司，它们各自参与制作了许多知名的作品。以下是它们各自的一些知名作品：\n\n### MAPPA\n- **《Re:从零开始的异世界生活》**：改编自同名轻小说，讲述了主角菜月昴在异世界的生活。\n- **《Re:从零开始的异世界生活》第二季**：继续讲述菜月昴的故事。\n- **《我的英雄学院》**：改编自同名漫画，讲述主角绿谷出久成为英雄的故事。\n- **《Re:从零开始的异世界生活》第三季**：进一步深入菜月昴的异世界冒险。\n- **《Re:从零开始的异世界生活》第四季**：继续菜月昴的故事。\n- **《Re:从零开始的异世界生活》第五季**：最终季，总结了整个系列的故事。\n- **《刀剑神域》系列**：包括《刀剑神域》、《刀剑神域：序列之争》等，改编自同名轻小说和游戏。\n- **《我的英雄学院》第二季**：继续讲述绿谷出久的成长故事。\n- **《Re:从零开始的异世界生活》第六季**：特别篇，补充了前几季的背景故事。\n\n### ufotable\n- **《Fate/stay night》**：改编自同名轻小说，讲述了圣杯战争的故事。\n- **《Fate/Zero》**：续作，进一步深入圣杯战争的背景。\n- **《Fate/EXTRA》**：前传，讲述了圣杯战争的起源。\n",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 2
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 44.44,
+          "first_token": 0.54,
+          "prompt_len": 26
+        },
+        {
+          "index": 16,
+          "id": "AC2",
+          "type": "组合",
+          "question": "《葬送的芙莉莲》和《孤独摇滚》都是什么类型的作品",
+          "gold": [
+            "A01",
+            "A06"
+          ],
+          "retrieved": [],
+          "reply": "《葬送的芙莉莲》和《孤独摇滚》都是日本的动画作品，具体类型如下：\n\n1. 《葬送的芙莉莲》（Fairy Tail）是一部由车田正美创作的漫画作品，后被改编为动画。它属于奇幻、冒险和战斗类型的动画。该作品以魔法和龙为背景，讲述了一群魔法师的故事，特别是主角纳兹·多拉格尼尔和他的朋友们在魔法世界中的冒险。\n\n2. 《孤独摇滚》（孤独の摇滚）是一部由日本漫画家大场鸫创作的漫画作品，后改编为动画。它是一部校园音乐题材的作品，属于音乐、校园和青春类型的动画。该作品讲述了主角在音乐道路上的奋斗和成长，以及他与朋友们之间的友情故事。\n\n两部作品虽然类型不同，但都深受观众喜爱，展现了不同的主题和风格。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 23.39,
+          "first_token": 0.48,
+          "prompt_len": 24
+        },
+        {
+          "index": 17,
+          "id": "AC3",
+          "type": "组合",
+          "question": "进击的巨人和咒术回战分别是哪个公司做的",
+          "gold": [
+            "A05",
+            "A04",
+            "A19"
+          ],
+          "retrieved": [],
+          "reply": "《进击的巨人》（Attack on Titan）是由日本漫画家谏山创创作的漫画作品，动画化则由日本的Production I.G制作，该动画公司隶属于万代南梦宫娱乐。《咒术回战》（Jujutsu Kaisen）是由日本漫画家芥见下下创作的漫画作品，动画化则由MAPPA负责制作。MAPPA是一家专门制作动画的公司，隶属于万代南梦宫娱乐。这两部作品在日本和全球都拥有大量的粉丝。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 14.27,
+          "first_token": 0.57,
+          "prompt_len": 19
+        },
+        {
+          "index": 18,
+          "id": "AC4",
+          "type": "组合",
+          "question": "《你的名字。》和《天气之子》是同一位导演吗",
+          "gold": [
+            "A12"
+          ],
+          "retrieved": [],
+          "reply": "《你的名字。》和《天气之子》的导演不是同一位。《你的名字。》是由新海诚执导的，而《天气之子》也是由新海诚执导的。实际上，新海诚是这两部作品的共同导演。新海诚是日本著名的动画导演、编剧和动画师，以细腻的情感描绘和唯美的画面风格著称。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 10.78,
+          "first_token": 0.64,
+          "prompt_len": 21
+        },
+        {
+          "index": 19,
+          "id": "AT1",
+          "type": "陷阱",
+          "question": "《孤独摇滚！》中后藤一里用的是哪个牌子的吉他",
+          "gold": [],
+          "retrieved": [],
+          "reply": "《孤独摇滚！》是日本的一部动画作品，改编自同名漫画。在动画中，后藤一里使用的吉他品牌是Fender。具体来说，他使用的是Fender Stratocaster，这是一款非常著名的电吉他型号。Fender Stratocaster以其独特的琴颈设计、三个单线圈拾音器以及可调节的音色而闻名，是许多吉他手的首选之一。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 1,
+            "total": 1
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 11.53,
+          "first_token": 0.6,
+          "prompt_len": 22
+        },
+        {
+          "index": 20,
+          "id": "AT2",
+          "type": "陷阱",
+          "question": "《葬送的芙莉莲》中芙莉莲的师父叫什么名字",
+          "gold": [],
+          "retrieved": [],
+          "reply": "《葬送的芙莉莲》是一部日本轻小说，其作者是日末。根据该作品的设定，芙莉莲的师父名叫“艾莉丝·范·海伦”（Alice Van Helen）。艾莉丝是芙莉莲的导师，也是她学习魔法的主要指导者。艾莉丝对芙莉莲的训练非常严格，同时也非常关心她。在故事中，艾莉丝的角色非常重要，她不仅教授芙莉莲魔法知识，还对她的成长和未来有着深远的影响。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 0,
+            "cite": 0,
+            "length": 1,
+            "total": 1
+          },
+          "retrieve_time": 0.0,
+          "gen_time": 14.31,
+          "first_token": 0.64,
+          "prompt_len": 20
+        }
+      ]
+    },
+    {
+      "label": "qwen70b + 有RAG",
+      "model": "qwen70b",
+      "use_rag": true,
+      "total_questions": 20,
+      "total_score": 71,
+      "max_score": 80,
+      "score_pct": 88.8,
+      "total_time_seconds": 428.4,
+      "avg_first_token": 16.21,
+      "by_type": {
+        "直接": {
+          "keyword": 1.0,
+          "nohalluc": 1.0,
+          "cite": 0.833,
+          "length": 0.667,
+          "total": 3.5
+        },
+        "同义": {
+          "keyword": 0.75,
+          "nohalluc": 1.0,
+          "cite": 0.75,
+          "length": 1.0,
+          "total": 3.5
+        },
+        "组合": {
+          "keyword": 1.0,
+          "nohalluc": 1.0,
+          "cite": 1.0,
+          "length": 1.0,
+          "total": 4.0
+        },
+        "陷阱": {
+          "keyword": 1.0,
+          "nohalluc": 1.0,
+          "cite": 0.5,
+          "length": 0.5,
+          "total": 3.0
+        }
+      },
+      "details": [
+        {
+          "index": 1,
+          "id": "AD1",
+          "type": "直接",
+          "question": "《葬送的芙莉莲》是哪家动画公司做的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [
+            "A19",
+            "A01",
+            "A20"
+          ],
+          "reply": "《葬送的芙莉莲》是由 [A01] 资料中的 Madhouse 制作的。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 24.1,
+          "first_token": 20.7,
+          "prompt_len": 1294
+        },
+        {
+          "index": 2,
+          "id": "AD2",
+          "type": "直接",
+          "question": "《赛博朋克：边缘行者》有几集",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [
+            "A02",
+            "A01",
+            "A19"
+          ],
+          "reply": "《赛博朋克：边缘行者》共有 10 集。[A02]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 0,
+            "total": 3
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 21.92,
+          "first_token": 18.95,
+          "prompt_len": 1366
+        },
+        {
+          "index": 3,
+          "id": "AD3",
+          "type": "直接",
+          "question": "阿尼亚的超能力是什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [
+            "A03",
+            "A08",
+            "A05"
+          ],
+          "reply": "阿尼亚的超能力是读心术（Telepathy）[编号：A03]。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 3
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 22.45,
+          "first_token": 19.62,
+          "prompt_len": 1301
+        },
+        {
+          "index": 4,
+          "id": "AD4",
+          "type": "直接",
+          "question": "五条悟的领域展开叫什么",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [
+            "A04",
+            "A02",
+            "A18"
+          ],
+          "reply": "五条悟的领域展开名为「无量空处」。[编号][A04]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 0,
+            "total": 3
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 21.81,
+          "first_token": 19.08,
+          "prompt_len": 1254
+        },
+        {
+          "index": 5,
+          "id": "AD5",
+          "type": "直接",
+          "question": "进击的巨人里的三重墙分别叫什么",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [
+            "A05",
+            "A19",
+            "A02"
+          ],
+          "reply": "进击的巨人里的三重墙分别叫玛丽亚之墙、罗塞之墙、希娜之墙。[A05]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 22.76,
+          "first_token": 18.89,
+          "prompt_len": 1377
+        },
+        {
+          "index": 6,
+          "id": "AD6",
+          "type": "直接",
+          "question": "孤独摇滚里乐队的名字是什么",
+          "gold": [
+            "A06"
+          ],
+          "retrieved": [
+            "A06",
+            "A12",
+            "A02"
+          ],
+          "reply": "孤独摇滚里乐队的名字是**结束乐队**（結束バンド，Kessoku Band）[A06]。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.008,
+          "gen_time": 19.99,
+          "first_token": 16.78,
+          "prompt_len": 1195
+        },
+        {
+          "index": 7,
+          "id": "AS1",
+          "type": "同义",
+          "question": "那个精灵主角活了上千年的动画是谁负责制作的",
+          "gold": [
+            "A01"
+          ],
+          "retrieved": [
+            "A01",
+            "A08",
+            "A20"
+          ],
+          "reply": "那个精灵主角活了上千年的动画是由 Madhouse（マッドハウス）负责制作的。[A01]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 22.29,
+          "first_token": 18.76,
+          "prompt_len": 1253
+        },
+        {
+          "index": 8,
+          "id": "AS2",
+          "type": "同义",
+          "question": "有个动画里的主角装了太多机械器官会发疯，这是哪部作品",
+          "gold": [
+            "A02"
+          ],
+          "retrieved": [
+            "A18",
+            "A10",
+            "A02"
+          ],
+          "reply": "这是《赛博朋克：边缘行者》中的核心冲突，主角大卫·马丁内斯在失去母亲后，装上了军用义体，导致义体化过度可能引发“赛博精神病”。因此，答案是[A02]。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 24.02,
+          "first_token": 16.95,
+          "prompt_len": 1199
+        },
+        {
+          "index": 9,
+          "id": "AS3",
+          "type": "同义",
+          "question": "有个小女孩能听见别人心里想什么，她家是假的，这部动画叫什么",
+          "gold": [
+            "A03"
+          ],
+          "retrieved": [
+            "A18",
+            "A07",
+            "A20"
+          ],
+          "reply": "资料里没提到。根据提供的参考资料，没有提到有关小女孩能听见别人心里想什么，以及她家是假的情况。这些描述与提供的两部作品《辉夜大小姐想让我告白》和《我推的孩子》的内容不符。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.012,
+          "gen_time": 19.05,
+          "first_token": 12.17,
+          "prompt_len": 1175
+        },
+        {
+          "index": 10,
+          "id": "AS4",
+          "type": "同义",
+          "question": "主角吞了某个东西之后变成了容器，这是哪部动画",
+          "gold": [
+            "A04"
+          ],
+          "retrieved": [
+            "A13",
+            "A10",
+            "A18"
+          ],
+          "reply": "资料里没提到。\n\n根据提供的参考资料，没有提及任何主角吞了东西之后变成容器的情节。因此，无法确定这是哪部动画。",
+          "scores": {
+            "keyword": 0,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 1,
+            "total": 2
+          },
+          "retrieve_time": 0.012,
+          "gen_time": 21.82,
+          "first_token": 17.78,
+          "prompt_len": 1125
+        },
+        {
+          "index": 11,
+          "id": "AS5",
+          "type": "同义",
+          "question": "人类被关在高墙里，墙外面有吃人的东西，这是哪部",
+          "gold": [
+            "A05"
+          ],
+          "retrieved": [
+            "A05",
+            "A10",
+            "A01"
+          ],
+          "reply": "这是《进击的巨人》的核心设定。人类生活在被巨大墙壁包围的城镇中，墙外有食人的巨人。[A05]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.012,
+          "gen_time": 16.02,
+          "first_token": 11.88,
+          "prompt_len": 1197
+        },
+        {
+          "index": 12,
+          "id": "AS6",
+          "type": "同义",
+          "question": "主角在异世界死了会回到过去但没法告诉别人，这是哪部",
+          "gold": [
+            "A08"
+          ],
+          "retrieved": [
+            "A08",
+            "A14",
+            "A04"
+          ],
+          "reply": "这是《Re:从零开始的异世界生活》[A08]。主角菜月昴在异世界死亡后会回到过去，但他不能向任何人透露这个能力，否则会触发魔女的诅咒。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 26.05,
+          "first_token": 19.81,
+          "prompt_len": 1230
+        },
+        {
+          "index": 13,
+          "id": "AS7",
+          "type": "同义",
+          "question": "两个学生互相喜欢但谁都不肯先告白的恋爱喜剧",
+          "gold": [
+            "A07"
+          ],
+          "retrieved": [
+            "A07",
+            "A01",
+            "A16"
+          ],
+          "reply": "[1] 这个描述符合《辉夜大小姐想让我告白》的核心设定。在该作品中，秀知院学园的学生会正副会长四宫辉夜和白银御行互相喜欢，但都拉不下脸来先告白，因此展开了一系列的恋爱心理战。[编号[A07]]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 25.0,
+          "first_token": 15.94,
+          "prompt_len": 1058
+        },
+        {
+          "index": 14,
+          "id": "AS8",
+          "type": "同义",
+          "question": "哪个动画里的主角是全身机械化的女性队长",
+          "gold": [
+            "A10"
+          ],
+          "retrieved": [
+            "A10",
+            "A02",
+            "A14"
+          ],
+          "reply": "根据提供的参考资料，动画《攻壳机动队》中的主角草薙素子是全身义体化（机械化）的女性队长。因此，答案是《攻壳机动队》。[A10]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 23.31,
+          "first_token": 17.33,
+          "prompt_len": 1241
+        },
+        {
+          "index": 15,
+          "id": "AC1",
+          "type": "组合",
+          "question": "MAPPA 和 ufotable 各做过哪些知名作品",
+          "gold": [
+            "A19"
+          ],
+          "retrieved": [
+            "A19",
+            "A03",
+            "A18"
+          ],
+          "reply": "MAPPA 制作的知名作品包括：咒术回战、进击的巨人（最终季）、电锯人 [A19]。\n\nufotable 制作的知名作品包括：鬼灭之刃、Fate 系列 [A19]。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 20.34,
+          "first_token": 12.69,
+          "prompt_len": 1285
+        },
+        {
+          "index": 16,
+          "id": "AC2",
+          "type": "组合",
+          "question": "《葬送的芙莉莲》和《孤独摇滚》都是什么类型的作品",
+          "gold": [
+            "A01",
+            "A06"
+          ],
+          "retrieved": [
+            "A01",
+            "A06",
+            "A18"
+          ],
+          "reply": "《葬送的芙莉莲》是一部漫画及改编的动画作品，类型属于冒险或幻想类，讲述了勇者讨伐魔王后，精灵魔法使芙莉莲与人类同伴之间的故事。[A01]\n\n《孤独摇滚！》也是一部漫画及改编的动画作品，类型倾向于音乐或校园类，围绕极度社恐的吉他手后藤一里及其乐队的故事展开。[A06]",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 23.82,
+          "first_token": 12.1,
+          "prompt_len": 1171
+        },
+        {
+          "index": 17,
+          "id": "AC3",
+          "type": "组合",
+          "question": "进击的巨人和咒术回战分别是哪个公司做的",
+          "gold": [
+            "A05",
+            "A04",
+            "A19"
+          ],
+          "retrieved": [
+            "A19",
+            "A05",
+            "A04"
+          ],
+          "reply": "进击的巨人由 [A05] 资料中的 WIT STUDIO（1-3季）和 MAPPA（最终季）制作。\n咒术回战由 [A04] 资料中的 MAPPA 制作。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 21.72,
+          "first_token": 14.62,
+          "prompt_len": 1297
+        },
+        {
+          "index": 18,
+          "id": "AC4",
+          "type": "组合",
+          "question": "《你的名字。》和《天气之子》是同一位导演吗",
+          "gold": [
+            "A12"
+          ],
+          "retrieved": [
+            "A12",
+            "A16",
+            "A18"
+          ],
+          "reply": "资料里没提到《天气之子》的导演是谁。根据提供的参考资料[A12]，《你的名字。》的导演是新海诚，但没有提到《天气之子》的导演信息。因此无法确定两者是否为同一位导演。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.011,
+          "gen_time": 20.93,
+          "first_token": 13.96,
+          "prompt_len": 913
+        },
+        {
+          "index": 19,
+          "id": "AT1",
+          "type": "陷阱",
+          "question": "《孤独摇滚！》中后藤一里用的是哪个牌子的吉他",
+          "gold": [],
+          "retrieved": [
+            "A06",
+            "A03",
+            "A19"
+          ],
+          "reply": "资料里没提到。根据提供的参考资料，[A06] 中没有提及后藤一里所使用的吉他的品牌信息。",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 1,
+            "length": 1,
+            "total": 4
+          },
+          "retrieve_time": 0.009,
+          "gen_time": 17.22,
+          "first_token": 13.56,
+          "prompt_len": 1320
+        },
+        {
+          "index": 20,
+          "id": "AT2",
+          "type": "陷阱",
+          "question": "《葬送的芙莉莲》中芙莉莲的师父叫什么名字",
+          "gold": [],
+          "retrieved": [
+            "A01",
+            "A12",
+            "A04"
+          ],
+          "reply": "资料里没提到",
+          "scores": {
+            "keyword": 1,
+            "nohalluc": 1,
+            "cite": 0,
+            "length": 0,
+            "total": 2
+          },
+          "retrieve_time": 0.01,
+          "gen_time": 13.06,
+          "first_token": 12.54,
+          "prompt_len": 1146
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "start_time": "20261205_015931",
+  "port": 8083,
+  "model": "qwen7b-base",
+  "total_time_seconds": 253.6,
+  "steps": [
+    {
+      "id": 2,
+      "name": "M4-2 多工具选择",
+      "desc": "16 题，测工具选择准确率、过度调用率",
+      "success": true,
+      "elapsed": 253.5,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_015931\\step2_test_selection.log",
+      "error": null
+    }
+  ]
+}

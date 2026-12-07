@@ -1,0 +1,139 @@
+{
+  "model": "qwen7b-base",
+  "details": [
+    {
+      "id": "MU1",
+      "question": "现在是几点，顺便帮我算一下 15 乘 4 等于几",
+      "expect_tools": [
+        "get_time",
+        "calculator"
+      ],
+      "called": [
+        "get_time",
+        "calculator"
+      ],
+      "rounds": 2,
+      "reply": "现在的时间是周六的凌晨2点19分。15乘以4等于60。",
+      "judge": {
+        "tool_covered": true,
+        "tool_partial": true,
+        "kw_all": true,
+        "kw_some": true,
+        "kw_hits": [
+          "60"
+        ],
+        "looped": false
+      },
+      "finish_reason": "stop",
+      "elapsed": 11.34
+    },
+    {
+      "id": "MU2",
+      "question": "上海天气怎么样，今天几号",
+      "expect_tools": [
+        "get_weather",
+        "get_time"
+      ],
+      "called": [
+        "get_weather",
+        "get_time"
+      ],
+      "rounds": 2,
+      "reply": "今天是2026年12月05日，星期六。上海的天气是多云，气温达到28°C，风向是东南风，风力等级为2级。当前时间是02:19。请注意根据实际天气情况调整出行计划。",
+      "judge": {
+        "tool_covered": true,
+        "tool_partial": true,
+        "kw_all": true,
+        "kw_some": true,
+        "kw_hits": [
+          "多云"
+        ],
+        "looped": false
+      },
+      "finish_reason": "stop",
+      "elapsed": 16.75
+    },
+    {
+      "id": "MU3",
+      "question": "《葬送的芙莉莲》和《孤独摇滚》分别是哪家公司做的",
+      "expect_tools": [
+        "search_knowledge",
+        "search_knowledge"
+      ],
+      "called": [
+        "search_knowledge",
+        "search_knowledge"
+      ],
+      "rounds": 2,
+      "reply": "《葬送的芙莉莲》是由 MAPPA 公司制作的，而《孤独摇滚》是由 CloverWorks 公司制作的。这两部作品都属于不同的制作公司。",
+      "judge": {
+        "tool_covered": true,
+        "tool_partial": true,
+        "kw_all": false,
+        "kw_some": true,
+        "kw_hits": [
+          "CloverWorks"
+        ],
+        "looped": false
+      },
+      "finish_reason": "stop",
+      "elapsed": 36.12
+    },
+    {
+      "id": "MU4",
+      "question": "进击的巨人里的三重墙叫什么，另外算一下 12 乘 12",
+      "expect_tools": [
+        "search_knowledge",
+        "calculator"
+      ],
+      "called": [
+        "search_knowledge",
+        "calculator"
+      ],
+      "rounds": 2,
+      "reply": "在《进击的巨人》中，三重墙分别叫做玛丽亚之墙、罗塞之墙和希娜之墙。另外，12 乘以 12 的结果是 144。",
+      "judge": {
+        "tool_covered": true,
+        "tool_partial": true,
+        "kw_all": true,
+        "kw_some": true,
+        "kw_hits": [
+          "玛丽亚",
+          "144"
+        ],
+        "looped": false
+      },
+      "finish_reason": "stop",
+      "elapsed": 31.05
+    },
+    {
+      "id": "MU5",
+      "question": "帮我算 5 乘 5，再算 6 乘 6，然后告诉我现在几点",
+      "expect_tools": [
+        "calculator",
+        "calculator",
+        "get_time"
+      ],
+      "called": [
+        "calculator",
+        "calculator",
+        "get_time"
+      ],
+      "rounds": 2,
+      "reply": "5 乘以 5 的结果是 25，6 乘以 6 的结果是 36。现在的时间是周六的凌晨 2 点 20 分。",
+      "judge": {
+        "tool_covered": true,
+        "tool_partial": true,
+        "kw_all": true,
+        "kw_some": true,
+        "kw_hits": [
+          "25",
+          "36"
+        ],
+        "looped": false
+      },
+      "finish_reason": "stop",
+      "elapsed": 17.37
+    }
+  ]
+}

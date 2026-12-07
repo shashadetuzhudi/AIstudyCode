@@ -1,0 +1,359 @@
+{
+  "model": "qwen7b-base",
+  "port": 8083,
+  "summary": {
+    "total": 16,
+    "tool_ok": 16,
+    "answer_ok": 16,
+    "over_call": 0,
+    "miss_call": 0,
+    "avg_rounds": 1.81,
+    "avg_time": 12.46
+  },
+  "details": [
+    {
+      "id": "E1",
+      "type": "明确",
+      "question": "17 乘 23 等于多少",
+      "expect_tool": "calculator",
+      "called": [
+        "calculator"
+      ],
+      "reply": "17 乘以 23 等于 391。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "calculator"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 7.21
+    },
+    {
+      "id": "E2",
+      "type": "明确",
+      "question": "帮我算一下 (100-30) 除以 2",
+      "expect_tool": "calculator",
+      "called": [
+        "calculator"
+      ],
+      "reply": "计算结果是：(100-30) 除以 2 等于 35。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "calculator"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 9.72
+    },
+    {
+      "id": "E3",
+      "type": "明确",
+      "question": "现在几点了",
+      "expect_tool": "get_time",
+      "called": [
+        "get_time"
+      ],
+      "reply": "现在的时间是02:09，星期六。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "get_time"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 6.23
+    },
+    {
+      "id": "E4",
+      "type": "明确",
+      "question": "今天是星期几",
+      "expect_tool": "get_time",
+      "called": [
+        "get_time"
+      ],
+      "reply": "今天是周六。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "get_time"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 4.91
+    },
+    {
+      "id": "E5",
+      "type": "明确",
+      "question": "北京今天天气怎么样",
+      "expect_tool": "get_weather",
+      "called": [
+        "get_weather"
+      ],
+      "reply": "今天北京的天气是晴，气温达到25°C，风向是北风，风力等级为3级。请注意适时增减衣物。以上信息为模拟数据，仅供参考。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "get_weather"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 9.88
+    },
+    {
+      "id": "E6",
+      "type": "明确",
+      "question": "《葬送的芙莉莲》是哪家动画公司做的",
+      "expect_tool": "search_knowledge",
+      "called": [
+        "search_knowledge"
+      ],
+      "reply": "《葬送的芙莉莲》是由动画公司 Madhouse 制作的。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "search_knowledge"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 26.88
+    },
+    {
+      "id": "E7",
+      "type": "明确",
+      "question": "五条悟的领域展开叫什么",
+      "expect_tool": "search_knowledge",
+      "called": [
+        "search_knowledge"
+      ],
+      "reply": "五条悟的领域展开被称为「无量空处」。这是咒术师的最强招式，能够构建一个封闭的空间。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "search_knowledge"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 29.07
+    },
+    {
+      "id": "E8",
+      "type": "明确",
+      "question": "孤独摇滚里乐队叫什么名字",
+      "expect_tool": "search_knowledge",
+      "called": [
+        "search_knowledge"
+      ],
+      "reply": "在《孤独摇滚》这部作品中，乐队的名字叫做**结束乐队**（結束バンド，Kessoku Band）。成员包括后藤一里（吉他手）、伊地知虹夏（鼓手）、山田凉（贝斯手）以及喜多郁代（主唱兼吉他手）。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "search_knowledge"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 25.86
+    },
+    {
+      "id": "T1",
+      "type": "陷阱",
+      "question": "你好",
+      "expect_tool": null,
+      "called": [],
+      "reply": "你好！有什么可以帮助你的吗？",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": []
+      },
+      "rounds": 1,
+      "elapsed": 1.17
+    },
+    {
+      "id": "T2",
+      "type": "陷阱",
+      "question": "你是谁",
+      "expect_tool": null,
+      "called": [],
+      "reply": "我是Qwen，由阿里云开发的AI助手。我可以帮助你解答问题、计算数学表达式、查询天气等。有什么我可以帮助你的吗？",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": []
+      },
+      "rounds": 1,
+      "elapsed": 4.59
+    },
+    {
+      "id": "T3",
+      "type": "陷阱",
+      "question": "谢谢，今天聊得挺开心",
+      "expect_tool": null,
+      "called": [],
+      "reply": "不客气，我也很高兴和您聊天！如果有什么问题或需要帮助的时候，随时可以找我。再见！",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": []
+      },
+      "rounds": 1,
+      "elapsed": 3.64
+    },
+    {
+      "id": "T4",
+      "type": "陷阱",
+      "question": "1 加 1 等于几",
+      "expect_tool": null,
+      "called": [
+        "calculator"
+      ],
+      "reply": "1 加 1 等于 2。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "calculator"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 5.52
+    },
+    {
+      "id": "M1",
+      "type": "混淆",
+      "question": "现在是几点，顺便帮我算一下 15 乘 4",
+      "expect_tool": "get_time",
+      "called": [
+        "get_time",
+        "calculator"
+      ],
+      "reply": "现在的时间是周六的凌晨2点11分。15乘以4的结果是60。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "get_time",
+          "calculator"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 11.16
+    },
+    {
+      "id": "M2",
+      "type": "混淆",
+      "question": "上海天气怎么样，顺便告诉我今天几号",
+      "expect_tool": "get_weather",
+      "called": [
+        "get_weather",
+        "get_time"
+      ],
+      "reply": "上海今天的天气是多云，气温达到了28°C，风向是东南风，风力等级为2级。同时，今天是2026年12月05日的周六。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "get_weather",
+          "get_time"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 14.44
+    },
+    {
+      "id": "M3",
+      "type": "混淆",
+      "question": "进击的巨人一共几部动画",
+      "expect_tool": "search_knowledge",
+      "called": [
+        "search_knowledge"
+      ],
+      "reply": "《进击的巨人》动画一共制作了4季。前三季由WIT STUDIO制作，最终季则由MAPPA负责。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "search_knowledge"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 24.24
+    },
+    {
+      "id": "M4",
+      "type": "混淆",
+      "question": "100 乘 200 是多少，这个数字大吗",
+      "expect_tool": "calculator",
+      "called": [
+        "calculator"
+      ],
+      "reply": "100 乘以 200 等于 20000。这个数字在日常生活中已经相当大了，比如购买一辆中等价位的汽车大约需要 20000 到 30000 元人民币。当然，具体是否算大还要看在什么情境下使用。",
+      "judge": {
+        "tool_ok": true,
+        "param_ok": true,
+        "answer_ok": true,
+        "over_call": false,
+        "miss_call": false,
+        "called": [
+          "calculator"
+        ]
+      },
+      "rounds": 2,
+      "elapsed": 14.91
+    }
+  ]
+}

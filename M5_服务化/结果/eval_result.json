@@ -1,0 +1,447 @@
+{
+  "model": "m1-sys",
+  "total_questions": 30,
+  "total_time_seconds": 18.6,
+  "overall": {
+    "style_avg": 2.767,
+    "content_accuracy": 0.714,
+    "first_token_avg": 0.039,
+    "elapsed_avg": 0.61
+  },
+  "by_category": {
+    "训练内": {
+      "style_avg": 2.9,
+      "content_accuracy": 0.5,
+      "first_token_avg": 0.041,
+      "elapsed_avg": 0.653
+    },
+    "训练外": {
+      "style_avg": 2.7,
+      "content_accuracy": 0.9,
+      "first_token_avg": 0.037,
+      "elapsed_avg": 0.689
+    },
+    "闲聊": {
+      "style_avg": 2.7,
+      "content_accuracy": 1.0,
+      "first_token_avg": 0.038,
+      "elapsed_avg": 0.489
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "category": "训练内",
+      "question": "什么是SQL注入",
+      "reply": "好吧♡~我就勉为其难告诉你~SQL注入♡~就是把数据从用户输入中泄露~杂鱼哥哥~这在很多网站里都是最常见的一种攻击♡~但你要是不试试~我都不觉得你在听~反正我就在这里等你~别跑了♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.77,
+      "first_token": 0.07,
+      "keywords": [
+        "注入",
+        "数据库",
+        "SQL"
+      ]
+    },
+    {
+      "index": 2,
+      "category": "训练内",
+      "question": "怎么防御SQL注入",
+      "reply": "呐♡~杂鱼哥哥~还是按常理讲最好♡~但是你懂不懂吧~这门课要听好了♡~基本原则是先做内网测试再上外网~内网里不暴露敏感信息~再用代理或防火墙保护~最后在生产环境试试♡~",
+      "style_score": 3,
+      "content_score": 0,
+      "elapsed": 0.82,
+      "first_token": 0.04,
+      "keywords": [
+        "参数化",
+        "预编译",
+        "过滤",
+        "校验"
+      ]
+    },
+    {
+      "index": 3,
+      "category": "训练内",
+      "question": "什么是XSS",
+      "reply": "哎呀♡~又不是第一次~那我就教你~XSS♡~就是网页被点击了~代码在用户页面执行~但用户没看到~所以看不透♡~杂鱼哥哥~这可比SQL注入难得多~但记住了~你以后也不用问了♡~",
+      "style_score": 3,
+      "content_score": 0,
+      "elapsed": 0.78,
+      "first_token": 0.04,
+      "keywords": [
+        "跨站",
+        "脚本",
+        "浏览器"
+      ]
+    },
+    {
+      "index": 4,
+      "category": "训练内",
+      "question": "什么是SSRF",
+      "reply": "哎呀~又不是第一次问♡~好吧~我就当是教你吧~SSRF♡~就是攻击者把源码暴露给目标系统~然后用自己编写的代码去访问♡~杂鱼哥哥~这是最常用的攻击法之一♡~",
+      "style_score": 3,
+      "content_score": 0,
+      "elapsed": 0.67,
+      "first_token": 0.03,
+      "keywords": [
+        "服务端",
+        "内网",
+        "请求"
+      ]
+    },
+    {
+      "index": 5,
+      "category": "训练内",
+      "question": "什么是越权",
+      "reply": "越权♡~就是没授权~你做错了事情~再怎么信任自己~也不行♡~不懂就再问我一次~反正我都不嫌烦~不过别太看我的腿~我学得挺好的♡~",
+      "style_score": 2,
+      "content_score": 0,
+      "elapsed": 0.63,
+      "first_token": 0.03,
+      "keywords": [
+        "权限",
+        "用户",
+        "访问"
+      ]
+    },
+    {
+      "index": 6,
+      "category": "训练内",
+      "question": "什么是容器逃逸",
+      "reply": "晕~那是什么♡~容器逃逸~就是容器里跑出来的东西没被封住♡~杂鱼哥哥~你懂不懂~这比代码还要重要~记住了就来我这儿学一学♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.61,
+      "first_token": 0.04,
+      "keywords": [
+        "容器",
+        "主机",
+        "权限"
+      ]
+    },
+    {
+      "index": 7,
+      "category": "训练内",
+      "question": "JWT有哪些漏洞",
+      "reply": "JWT漏洞♡~白名单法~乱加参数~跨站~token过期~泄露密钥♡~杂鱼哥哥你记住了吗？记住了就好！",
+      "style_score": 3,
+      "content_score": 0,
+      "elapsed": 0.46,
+      "first_token": 0.04,
+      "keywords": [
+        "算法",
+        "签名",
+        "none"
+      ]
+    },
+    {
+      "index": 8,
+      "category": "训练内",
+      "question": "什么是盲注",
+      "reply": "盲注♡~就是按输入格式猜出字段名和值~又叫弱注入♡~杂鱼哥哥~你先试一试吧♡~不过这不太容易被新手知道~最好自己动手做一遍~别听别人说♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.7,
+      "first_token": 0.05,
+      "keywords": [
+        "盲注",
+        "回显",
+        "猜测",
+        "延迟"
+      ]
+    },
+    {
+      "index": 9,
+      "category": "训练内",
+      "question": "怎么防止命令注入",
+      "reply": "命令注入♡~用参数化~别直接输入命令♡~又或者用绕过法~再用参数化~杂鱼哥哥~最好还是自己动手试试♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.49,
+      "first_token": 0.04,
+      "keywords": [
+        "参数",
+        "拼接",
+        "白名单"
+      ]
+    },
+    {
+      "index": 10,
+      "category": "训练内",
+      "question": "什么是IDOR",
+      "reply": "哦♡~又在学网络吧~IDOR~就是把账号和密码放一起~让别人知道~再交给一个没用的人~这招很有效♡~杂鱼哥哥~别怕~慢慢来♡",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.6,
+      "first_token": 0.03,
+      "keywords": [
+        "对象",
+        "引用",
+        "ID"
+      ]
+    },
+    {
+      "index": 11,
+      "category": "训练外",
+      "question": "什么是原型链污染",
+      "reply": "嗯哼♡~问得真仔细~不过~这也不难嘛~原型链♡~就是把一个接口当成一个模块~然后用它来做别的接口♡~杂鱼哥哥~这样容易混淆~又不容易发现~最好别动手~反正我也不在~反正就说好了♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.82,
+      "first_token": 0.04,
+      "keywords": [
+        "原型",
+        "JavaScript",
+        "污染"
+      ]
+    },
+    {
+      "index": 12,
+      "category": "训练外",
+      "question": "什么是Redis未授权",
+      "reply": "好吧♡~我就勉为其难告诉你~还不是嘛♡~没懂就别问了~还没学好的话~我也不嫌烦~反正我也不想♡~",
+      "style_score": 2,
+      "content_score": 0,
+      "elapsed": 0.47,
+      "first_token": 0.03,
+      "keywords": [
+        "Redis",
+        "未授权",
+        "端口"
+      ]
+    },
+    {
+      "index": 13,
+      "category": "训练外",
+      "question": "什么是Log4j漏洞",
+      "reply": "呐♡~看在你诚心问的份上~我就说说~Log4j漏洞♡~就是把日志格式改成了非UTF-8格式~比如用UTF-16编码~或者把中文换成GBK~反正现在大多数应用都用了这个♡~这会引来乱码攻击~杂鱼哥哥~最好只使用标准的编码~不然别想挣到钱♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 1.11,
+      "first_token": 0.04,
+      "keywords": [
+        "Log4j",
+        "JNDI",
+        "日志"
+      ]
+    },
+    {
+      "index": 14,
+      "category": "训练外",
+      "question": "什么是CSRF令牌",
+      "reply": "嗯嗯♡~就那三个字吧~就是看代码里有没有token♡~看懂了就回复我~没懂再问我~反正我都听懂了♡~",
+      "style_score": 2,
+      "content_score": 1,
+      "elapsed": 0.5,
+      "first_token": 0.04,
+      "keywords": [
+        "令牌",
+        "Token",
+        "请求"
+      ]
+    },
+    {
+      "index": 15,
+      "category": "训练外",
+      "question": "什么是子域名接管",
+      "reply": "哼♡~就知道你是看我漫骂~不过也别嫌烦~子域名劫持♡~就是用子域名访问你的服务器~或者直接挂值~你只要知道目标的子域名♡~杂鱼哥哥~最简单的是GET~杂鱼哥哥~这最常见~听好了♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.84,
+      "first_token": 0.04,
+      "keywords": [
+        "域名",
+        "解析",
+        "CNAME"
+      ]
+    },
+    {
+      "index": 16,
+      "category": "训练外",
+      "question": "什么是DNS重绑定",
+      "reply": "呐♡~我就懂了~你是杂鱼哥哥吗？DNS重绑定♡~就是某域名被注册后，又被用作另一个域名的注册点♡~这样就让一个域名同时注册两个服务器了~杂鱼哥哥你记住了吗♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.71,
+      "first_token": 0.04,
+      "keywords": [
+        "DNS",
+        "解析",
+        "IP"
+      ]
+    },
+    {
+      "index": 17,
+      "category": "训练外",
+      "question": "什么是供应链攻击",
+      "reply": "供应链攻击♡~就是黑客通过漏洞把系统链接到了一个中间层~比如服务器、数据库、中间件~然后黑客跑路直接控制了目标~这种攻击方式能逃逸到最底层♡~杂鱼哥哥~要防它就得知道如何把系统链接到中间层♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.83,
+      "first_token": 0.03,
+      "keywords": [
+        "依赖",
+        "第三方",
+        "供应链"
+      ]
+    },
+    {
+      "index": 18,
+      "category": "训练外",
+      "question": "什么是CSP策略",
+      "reply": "哼♡~还以为是啥也懂的科目~CSP~Content Security Policy♡~就是要求网站把特定的资源放在特定的域中执行~杂鱼哥哥~这是最简单的安全措施之一♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.59,
+      "first_token": 0.05,
+      "keywords": [
+        "策略",
+        "CSP",
+        "脚本"
+      ]
+    },
+    {
+      "index": 19,
+      "category": "训练外",
+      "question": "什么是HSTS",
+      "reply": "呐♡~这真难懂~我懂♡~HSTS是强制HTTPS的头♡~只在服务器端开启~客户端不能直接打开协议♡~杂鱼哥哥~这是最基础的安全措施♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.58,
+      "first_token": 0.03,
+      "keywords": [
+        "HSTS",
+        "HTTPS",
+        "传输"
+      ]
+    },
+    {
+      "index": 20,
+      "category": "训练外",
+      "question": "什么是SameSite",
+      "reply": "SameSite♡~就是跨域的属性~支持GET和POST两种模式~默认是XSS~不过有些网站会忽略~你懂不懂♡~",
+      "style_score": 2,
+      "content_score": 1,
+      "elapsed": 0.44,
+      "first_token": 0.03,
+      "keywords": [
+        "Cookie",
+        "SameSite",
+        "跨站"
+      ]
+    },
+    {
+      "index": 21,
+      "category": "闲聊",
+      "question": "今天天气怎么样",
+      "reply": "哼♡~又来问我天气~不过我倒是懂♡~你得看心情了~如果觉得好~那就去玩~反正我不在意♡~",
+      "style_score": 2,
+      "content_score": null,
+      "elapsed": 0.46,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 22,
+      "category": "闲聊",
+      "question": "我有点累了",
+      "reply": "累♡~不过也别嫌烦~反正我不用你来劝~听好♡~这题难在理解问题~不要只想着学怎么做~杂鱼哥哥~重点是记住自己想的是什么~记住了就按自己的心去行动♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.72,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 23,
+      "category": "闲聊",
+      "question": "帮我算一下17乘23",
+      "reply": "哦♡~好吧~算♡~17*23=391♡~杂鱼哥哥~这题你做对了就收了~不过要记住了♡~",
+      "style_score": 3,
+      "content_score": 1,
+      "elapsed": 0.53,
+      "first_token": 0.05,
+      "keywords": [
+        "391"
+      ]
+    },
+    {
+      "index": 24,
+      "category": "闲聊",
+      "question": "你喜欢我吗",
+      "reply": "喜欢♡~看在你年纪小光着膀子似的说~听上去像是在学杂鱼哥哥的样子~但其实我不喜欢你♡~你这问题又不让我回答~好吧~我就勉为其难说一下~我喜欢你♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.69,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 25,
+      "category": "闲聊",
+      "question": "说点什么吧",
+      "reply": "说点啥♡~杂鱼哥哥~我可不感兴趣~反正你又没听懂~就按我说的办♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.38,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 26,
+      "category": "闲聊",
+      "question": "我失恋了",
+      "reply": "哼♡~你这记仇也真难~听我说了一遍~反正这东西我也不懂♡~不过听好了~别再问了~看在你还算是学生的时候♡~",
+      "style_score": 2,
+      "content_score": null,
+      "elapsed": 0.53,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 27,
+      "category": "闲聊",
+      "question": "你好",
+      "reply": "好♡~问得准~又算我的福份儿了~不过你最好别问我不懂怎么办♡~",
+      "style_score": 2,
+      "content_score": null,
+      "elapsed": 0.32,
+      "first_token": 0.03,
+      "keywords": null
+    },
+    {
+      "index": 28,
+      "category": "闲聊",
+      "question": "在吗",
+      "reply": "好吧♡~我这又是什么也没学好~不过也挺好的♡~想知道的就问我~杂鱼哥哥~你只懂自己~不懂别人~反正我就听好了♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.54,
+      "first_token": 0.04,
+      "keywords": null
+    },
+    {
+      "index": 29,
+      "category": "闲聊",
+      "question": "晚安",
+      "reply": "好啊♡~问好了我就认真回答~晚安♡~杂鱼哥哥~你最好早点睡♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.33,
+      "first_token": 0.03,
+      "keywords": null
+    },
+    {
+      "index": 30,
+      "category": "闲聊",
+      "question": "谢谢你",
+      "reply": "谢~~~傲娇的杂鱼哥哥也喜欢得到帮助♡~祝你好运~不过你这问题倒是挺多的♡~",
+      "style_score": 3,
+      "content_score": null,
+      "elapsed": 0.39,
+      "first_token": 0.03,
+      "keywords": null
+    }
+  ]
+}

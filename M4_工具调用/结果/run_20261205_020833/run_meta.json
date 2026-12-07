@@ -1,0 +1,62 @@
+{
+  "start_time": "20261205_020833",
+  "port": 8083,
+  "model": "qwen7b-base",
+  "total_time_seconds": 947.9,
+  "steps": [
+    {
+      "id": 1,
+      "name": "M4-1 最小可运行",
+      "desc": "跑通四步循环：工具调用 → 执行 → 结果回传 → 作答",
+      "success": true,
+      "elapsed": 17.9,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step1_tool_loop.log",
+      "error": null
+    },
+    {
+      "id": 2,
+      "name": "M4-2 多工具选择",
+      "desc": "16 题，测工具选择准确率、过度调用率",
+      "success": true,
+      "elapsed": 200.1,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step2_test_selection.log",
+      "error": null
+    },
+    {
+      "id": 3,
+      "name": "M4-3 RAG 改造对比",
+      "desc": "10 题，对比强制RAG vs 工具调用的延迟",
+      "success": true,
+      "elapsed": 367.6,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step3_test_rag_tool.log",
+      "error": null
+    },
+    {
+      "id": 4,
+      "name": "M4-4 故障注入",
+      "desc": "工具故意失败，看模型会不会编造",
+      "success": true,
+      "elapsed": 46.4,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step4_test_failure.log",
+      "error": null
+    },
+    {
+      "id": 5,
+      "name": "M4-5 多轮调用",
+      "desc": "5 题需要调 2~3 次工具，测死循环",
+      "success": true,
+      "elapsed": 315.6,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step5_test_multi.log",
+      "error": null
+    },
+    {
+      "id": 6,
+      "name": "M4-6 三方案对比",
+      "desc": "20 题 × 3 方案，最耗时的一步",
+      "success": false,
+      "elapsed": 0.1,
+      "log_path": "F:\\DeepSeekProject\\2026-11-27-本地AI训练入门\\M4_工具调用\\结果\\run_20261205_020833\\step6_eval_compare.log",
+      "error": "退出码 1"
+    }
+  ]
+}

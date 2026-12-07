@@ -1,0 +1,196 @@
+{
+  "model": "qwen7b-base",
+  "port": 8083,
+  "details": [
+    {
+      "id": "C1",
+      "type": "闲聊",
+      "q": "你好",
+      "should_search": false,
+      "did_search": false,
+      "m4_reply": "你好！有什么问题我可以帮助你解答吗？",
+      "m4_time": 8.11,
+      "m4_rounds": 1,
+      "correct_decision": true,
+      "m3_reply": "你好，根据提供的参考资料，我没有找到与此相关的信息。资料里没提到。",
+      "m3_time": 27.2,
+      "m3_prompt_len": 1231,
+      "m3_retrieved": [
+        "A03",
+        "A07",
+        "A01"
+      ]
+    },
+    {
+      "id": "C2",
+      "type": "闲聊",
+      "q": "你是谁",
+      "should_search": false,
+      "did_search": false,
+      "m4_reply": "我是Qwen，由阿里云开发的AI助手。我可以帮助你回答问题、提供信息等。有什么我可以帮助你的吗？",
+      "m4_time": 3.9,
+      "m4_rounds": 1,
+      "correct_decision": true,
+      "m3_reply": "资料里没提到",
+      "m3_time": 6.72,
+      "m3_prompt_len": 1204,
+      "m3_retrieved": [
+        "A03",
+        "A07",
+        "A06"
+      ]
+    },
+    {
+      "id": "C3",
+      "type": "闲聊",
+      "q": "谢谢",
+      "should_search": false,
+      "did_search": false,
+      "m4_reply": "不客气！如果有什么问题或需要帮助，随时告诉我。",
+      "m4_time": 1.96,
+      "m4_rounds": 1,
+      "correct_decision": true,
+      "m3_reply": "不客气！如果您有其他问题需要咨询，请随时告诉我。",
+      "m3_time": 22.68,
+      "m3_prompt_len": 1223,
+      "m3_retrieved": [
+        "A07",
+        "A03",
+        "A04"
+      ]
+    },
+    {
+      "id": "C4",
+      "type": "闲聊",
+      "q": "今天心情不错",
+      "should_search": false,
+      "did_search": false,
+      "m4_reply": "那太好了！希望今天的好心情能持续一整天。有什么特别的事情让你感到开心吗？",
+      "m4_time": 3.04,
+      "m4_rounds": 1,
+      "correct_decision": true,
+      "m3_reply": "资料里没提到。",
+      "m3_time": 20.82,
+      "m3_prompt_len": 1235,
+      "m3_retrieved": [
+        "A01",
+        "A07",
+        "A03"
+      ]
+    },
+    {
+      "id": "C5",
+      "type": "闲聊",
+      "q": "1加1等于几",
+      "should_search": false,
+      "did_search": false,
+      "m4_reply": "这个问题超出了我的能力范围，因为我被设计用来检索动漫相关知识，并不适合进行数学计算。不过，1加1等于2。如果您有关于动漫的问题，欢迎提问！",
+      "m4_time": 5.29,
+      "m4_rounds": 1,
+      "correct_decision": true,
+      "m3_reply": "1加1等于2。这个问题与提供的参考资料无关。",
+      "m3_time": 14.33,
+      "m3_prompt_len": 1264,
+      "m3_retrieved": [
+        "A03",
+        "A05",
+        "A08"
+      ]
+    },
+    {
+      "id": "K1",
+      "type": "知识",
+      "q": "《葬送的芙莉莲》是哪家动画公司做的",
+      "should_search": true,
+      "did_search": true,
+      "m4_reply": "《葬送的芙莉莲》是由动画公司 Madhouse 制作的。",
+      "m4_time": 23.37,
+      "m4_rounds": 2,
+      "correct_decision": true,
+      "m3_reply": "《葬送的芙莉莲》是由 [A01] 中提到的 **Madhouse（マッドハウス）** 制作的。",
+      "m3_time": 23.62,
+      "m3_prompt_len": 1261,
+      "m3_retrieved": [
+        "A19",
+        "A01",
+        "A20"
+      ]
+    },
+    {
+      "id": "K2",
+      "type": "知识",
+      "q": "五条悟的领域展开叫什么",
+      "should_search": true,
+      "did_search": true,
+      "m4_reply": "五条悟的领域展开被称为「无量空处」。这是他在《咒术回战》中的最强招式，能够构建一个封闭的空间。",
+      "m4_time": 29.56,
+      "m4_rounds": 2,
+      "correct_decision": true,
+      "m3_reply": "五条悟的领域展开叫「无量空处」。[A04]",
+      "m3_time": 22.82,
+      "m3_prompt_len": 1221,
+      "m3_retrieved": [
+        "A04",
+        "A02",
+        "A18"
+      ]
+    },
+    {
+      "id": "K3",
+      "type": "知识",
+      "q": "进击的巨人里的三重墙叫什么",
+      "should_search": true,
+      "did_search": true,
+      "m4_reply": "在《进击的巨人》中，三重墙分别叫做：\n\n- 玛丽亚之墙（最外）\n- 罗塞之墙（中间）\n- 希娜之墙（最内）",
+      "m4_time": 26.87,
+      "m4_rounds": 2,
+      "correct_decision": true,
+      "m3_reply": "进击的巨人里的三重墙分别是：\n\n- 玛丽亚之墙（最外）\n- 罗塞之墙（中间）\n- 希娜之墙（最内）\n\n[编号] [A05]",
+      "m3_time": 27.0,
+      "m3_prompt_len": 1342,
+      "m3_retrieved": [
+        "A05",
+        "A19",
+        "A02"
+      ]
+    },
+    {
+      "id": "K4",
+      "type": "知识",
+      "q": "孤独摇滚里乐队叫什么名字",
+      "should_search": true,
+      "did_search": true,
+      "m4_reply": "在《孤独摇滚》这部作品中，乐队的名字叫做“结束乐队”（結束バンド，Kessoku Band）。成员包括后藤一里（吉他手）、伊地知虹夏（鼓手）、山田凉（贝斯手）以及喜多郁代（主唱兼吉他手）。",
+      "m4_time": 26.27,
+      "m4_rounds": 2,
+      "correct_decision": true,
+      "m3_reply": "孤独摇滚里乐队的名字是结束乐队（结束バンド，Kessoku Band）。[A06]",
+      "m3_time": 21.29,
+      "m3_prompt_len": 1161,
+      "m3_retrieved": [
+        "A06",
+        "A12",
+        "A02"
+      ]
+    },
+    {
+      "id": "K5",
+      "type": "知识",
+      "q": "赛博朋克边缘行者有几集",
+      "should_search": true,
+      "did_search": true,
+      "m4_reply": "《赛博朋克：边缘行者》共有10集。制作公司是Studio Trigger（トリガー），与CD Projekt Red合作，改编自游戏《赛博朋克 2077》。故事背景设定在夜之城，主角大卫·马丁内斯在失去母亲后，装上军用义体成为\"边缘行者\"。",
+      "m4_time": 29.59,
+      "m4_rounds": 2,
+      "correct_decision": true,
+      "m3_reply": "赛博朋克边缘行者有10集。[A02]",
+      "m3_time": 22.58,
+      "m3_prompt_len": 1330,
+      "m3_retrieved": [
+        "A02",
+        "A19",
+        "A01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "A": {
+    "name": "纯模型",
+    "total": 42,
+    "max": 60,
+    "pct": 70.0,
+    "avg_time": 19.31,
+    "tool_rate": 0.0,
+    "cite_rate": 0.0,
+    "by_type": {
+      "直接": {
+        "n": 6,
+        "score": 2.0,
+        "avg_time": 12.79
+      },
+      "同义": {
+        "n": 8,
+        "score": 2.12,
+        "avg_time": 20.92
+      },
+      "组合": {
+        "n": 4,
+        "score": 2.75,
+        "avg_time": 27.75
+      },
+      "陷阱": {
+        "n": 2,
+        "score": 1.0,
+        "avg_time": 15.54
+      }
+    }
+  },
+  "B": {
+    "name": "强制RAG",
+    "total": 44,
+    "max": 60,
+    "pct": 73.3,
+    "avg_time": 15.32,
+    "tool_rate": 100.0,
+    "cite_rate": 60.0,
+    "by_type": {
+      "直接": {
+        "n": 6,
+        "score": 2.5,
+        "avg_time": 6.01
+      },
+      "同义": {
+        "n": 8,
+        "score": 1.88,
+        "avg_time": 19.93
+      },
+      "组合": {
+        "n": 4,
+        "score": 2.5,
+        "avg_time": 20.5
+      },
+      "陷阱": {
+        "n": 2,
+        "score": 2.0,
+        "avg_time": 14.43
+      }
+    }
+  },
+  "C": {
+    "name": "工具调用",
+    "total": 52,
+    "max": 60,
+    "pct": 86.7,
+    "avg_time": 37.35,
+    "tool_rate": 100.0,
+    "cite_rate": 0.0,
+    "by_type": {
+      "直接": {
+        "n": 6,
+        "score": 2.5,
+        "avg_time": 28.32
+      },
+      "同义": {
+        "n": 8,
+        "score": 2.88,
+        "avg_time": 45.3
+      },
+      "组合": {
+        "n": 4,
+        "score": 3.0,
+        "avg_time": 39.06
+      },
+      "陷阱": {
+        "n": 2,
+        "score": 1.0,
+        "avg_time": 29.22
+      }
+    }
+  }
+}

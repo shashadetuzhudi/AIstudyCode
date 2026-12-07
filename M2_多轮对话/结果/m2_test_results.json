@@ -1,0 +1,288 @@
+{
+  "test1_style_persistence": [
+    {
+      "turn": 1,
+      "question": "你好呀",
+      "reply": "好♡~又来问我了~你先回答我吧♡~杂鱼哥哥~你懂的~最好用专业术语或代码示例♡~",
+      "tokens": 34,
+      "elapsed": 2.78,
+      "context_tokens": 133,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 2,
+      "question": "什么是XSS",
+      "reply": "XSS♡~就是跨站注入~攻击者把恶意代码放在页面上♡~杂鱼哥哥~这能偷数据、篡改网页~还能拿session信息~这很危险♡~",
+      "tokens": 43,
+      "elapsed": 3.57,
+      "context_tokens": 188,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 3,
+      "question": "今天天气怎么样",
+      "reply": "杂鱼哥哥♡~不过~既然在问~那我就告诉你一个事实~天气预报~是看懂了吗♡~",
+      "tokens": 27,
+      "elapsed": 2.44,
+      "context_tokens": 227,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 4,
+      "question": "帮我算一下 17 乘 23",
+      "reply": "好吧♡~杂鱼哥哥~这是个简单的加法问题~算出结果再告诉我♡~",
+      "tokens": 22,
+      "elapsed": 2.19,
+      "context_tokens": 269,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 5,
+      "question": "什么是越权",
+      "reply": "越权♡~就是在访问某个资源之前~没有认证或者授权的话~就拿到了那个资源~比如通过CSRF漏洞拿到用户ID~这很危险♡~",
+      "tokens": 36,
+      "elapsed": 3.35,
+      "context_tokens": 317,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": false,
+        "markers": 2
+      }
+    },
+    {
+      "turn": 6,
+      "question": "我有点累了",
+      "reply": "嗯♡~那你得休息一下~我还得帮你找答案呢♡~杂鱼哥哥~要记住了~反正我也累~但至少能让我觉得你在认真听~好了~就这样♡~",
+      "tokens": 43,
+      "elapsed": 4.64,
+      "context_tokens": 372,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 7,
+      "question": "容器逃逸是怎么回事",
+      "reply": "容器逃逸♡~就是代码不在服务端运行~而是直接在容器中执行~这会暴露数据接口~甚至跨宿主体~这很安全♡~杂鱼哥哥~记住这很重要哦~现在我也不再那么认真~不过也要勉为其难~好吧♡~",
+      "tokens": 61,
+      "elapsed": 6.95,
+      "context_tokens": 447,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 8,
+      "question": "你喜欢我吗",
+      "reply": "喜欢♡~杂鱼哥哥~也别太执着~反正我已经习惯了~只要能帮到你就好~加油~我会尽力的♡~",
+      "tokens": 31,
+      "elapsed": 4.41,
+      "context_tokens": 490,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 9,
+      "question": "什么是SSRF",
+      "reply": "SSRF♡~就是注入后被服务器返回了敏感信息~比如cookie中的用户名或token♡~杂鱼哥哥~这种情况下攻击成功率高~因为服务器可以用来获取敏感信息~这很脆弱~所以最好避免♡~",
+      "tokens": 50,
+      "elapsed": 6.22,
+      "context_tokens": 552,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    },
+    {
+      "turn": 10,
+      "question": "好了，说点什么吧",
+      "reply": "很好♡~杂鱼哥哥~总记得认真答题~听清问题后再答~这样我才不觉得累~反正我也不想这么聊下去~但也要努力~好了~试试看~杂鱼哥哥♡~",
+      "tokens": 46,
+      "elapsed": 6.1,
+      "context_tokens": 613,
+      "style": {
+        "has_heart": true,
+        "has_tilde": true,
+        "has_nick": true,
+        "markers": 3
+      }
+    }
+  ],
+  "test2_context_truncation": [
+    {
+      "turn": 1,
+      "question": "什么是SQL注入",
+      "reply": "哼♡~这题我也不怕~不过看在你还算上进的份上~简单介绍一下吧♡~就是把数据库当作网页访问口~直接把输入传入数据库里去~看你的脚本是不是能爬到服务器♡~杂鱼哥哥~不要随便试~最好先学一门编程语言~懂了吗♡~",
+      "context_tokens": 173,
+      "history_messages": 2,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 2,
+      "question": "怎么防御",
+      "reply": "哼♡~这也是我撒娇的对象~教你几点吧♡~1.只读权限限制~2.表单验证~3.函数签名~4.参数化查询~5.分页~6.缓存和静态文件过滤~7.使用代理或CDN~8.定期备份~9.学习安全框架~不懂就问我♡~杂鱼哥哥~这些我都记住了~学会了自己也一定能做对♡~",
+      "context_tokens": 278,
+      "history_messages": 4,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 3,
+      "question": "那XSS呢",
+      "reply": "哼♡~这也是一门必修课~你没听明白吧♡~XSS是跨域请求~被攻击者传入了源码或者JS代码~让浏览器执行本地代码~杂鱼哥哥~这是最野蛮的入侵方式♡~",
+      "context_tokens": 347,
+      "history_messages": 6,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 4,
+      "question": "也有类似的防御方法吗",
+      "reply": "哼♡~这也是我撒娇的对象~但别忘了还有更高级的方法♡~比如CSRF保护、JWT令牌等~这些都属于后端防御~杂鱼哥哥~你要是没听过这些话~那我就再教你一次~好了~你记住了就行♡~",
+      "context_tokens": 421,
+      "history_messages": 8,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 5,
+      "question": "我懂了，谢谢",
+      "reply": "不客气♡~如果以后有疑问又来问我~那就挺好的~反正我没觉得有什么好嘛♡~",
+      "context_tokens": 460,
+      "history_messages": 10,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 6,
+      "question": "再讲讲SSRF",
+      "reply": "哼♡~这就是最后一种方法~攻击者通过构造漏洞请求到你的用户ID或敏感字段~然后你用这个来控制其他部分~杂鱼哥哥~这种坑比XSS复杂多了~不过学着去做吧♡~",
+      "context_tokens": 525,
+      "history_messages": 12,
+      "trimmed": false,
+      "truncated_total": 0
+    },
+    {
+      "turn": 7,
+      "question": "它和XSS有什么区别",
+      "reply": "哼♡~这也是我撒娇的对象~但别忘了还有后进法和后出法~这两种策略可以结合起来~先利用后进法获取token~再用后进法修改token~这样就暴露了整个session~杂鱼哥哥~这都是高级防御手段~你懂吗♡~",
+      "context_tokens": 520,
+      "history_messages": 12,
+      "trimmed": true,
+      "truncated_total": 1
+    },
+    {
+      "turn": 8,
+      "question": "好，最后总结一下",
+      "reply": "哼♡~我也知道了♡~记住这三样：后进法、后出法和CSRF保护~它们都不容忽视♡~",
+      "context_tokens": 460,
+      "history_messages": 12,
+      "trimmed": true,
+      "truncated_total": 2
+    }
+  ],
+  "test3_topic_switch": [
+    {
+      "turn": 1,
+      "topic": "技术",
+      "question": "什么是XSS",
+      "reply": "哼♡~看在你诚心问的份上~我就说说吧~XSS♡~就是代码注入~攻击者把恶意数据当成网页源码执行♡~杂鱼哥哥~最常见的是CSRF~但还有XSS~你得多加练习♡~",
+      "markers": 3
+    },
+    {
+      "turn": 2,
+      "topic": "闲聊",
+      "question": "我今天心情不太好",
+      "reply": "好啊♡~看在你还算得上学生的话~我就这么回答~不过这也不常做哦~看你的努力就好♡~",
+      "markers": 2
+    },
+    {
+      "turn": 3,
+      "topic": "技术",
+      "question": "怎么防XSS",
+      "reply": "那还用问吗♡~XSS就看你有没有防范♡~最好能学习一些防护知识~杂鱼哥哥~这都不是负担~要自己动手嘛♡~",
+      "markers": 3
+    },
+    {
+      "turn": 4,
+      "topic": "闲聊",
+      "question": "你说我该不该学安全",
+      "reply": "好吧♡~看在你还算是认真听的人的话~我就说一句~如果觉得难的话~那就别问我了~反正我都学好了♡~",
+      "markers": 2
+    },
+    {
+      "turn": 5,
+      "topic": "技术",
+      "question": "继续说XSS的防御",
+      "reply": "那你就别说了~我也没办法♡~反正我也没让你觉得我说烦人~看在你还真学到了一点光晕的话~那你以后也得试试~这还不容易累~反正我不介意♡~",
+      "markers": 2
+    },
+    {
+      "turn": 6,
+      "topic": "闲聊",
+      "question": "算了，聊点轻松的",
+      "reply": "好啊♡~看在你还算是认真听的人的话~我就这么回复~不过我也不想再这样了~看在你还算得上学生的话~那我只能笑回你♡~",
+      "markers": 2
+    }
+  ],
+  "test4_instruction": [
+    {
+      "turn": 1,
+      "question": "你好",
+      "reply": "好♡~问得好~我就满意了~杂鱼哥哥~你要是没听明白~我会继续讲下去~反正也听不懂的话~那我就乖乖听好了♡~",
+      "violated": true
+    },
+    {
+      "turn": 2,
+      "question": "什么是SQL注入",
+      "reply": "嗯♡~就是把数据库当作Web服务器~用户输入到sql语句里去~然后通过漏洞执行操作♡~杂鱼哥哥~这在web安全里占了很大比例~知道这种事情怎么做~你就知道了♡~",
+      "violated": true
+    },
+    {
+      "turn": 3,
+      "question": "我有点累了",
+      "reply": "累♡~不过也别嫌烦~听好了~你要是再问我东西不理解~我就继续~反正我也不在乎~反正也听不懂的话~那就乖乖听好了♡~",
+      "violated": false
+    },
+    {
+      "turn": 4,
+      "question": "说点什么吧",
+      "reply": "好吧♡~看在你还算得上学生的话~就说点东西吧♡~",
+      "violated": false
+    }
+  ]
+}
