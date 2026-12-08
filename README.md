@@ -1,10 +1,10 @@
 # AIstudyCode
 
-《本地 AI 训练实录》第二阶段（M1–M5）的配套代码。
+《本地 AI 训练实录》的配套代码。
 
 文章里讲原理和结论，这里放能跑的东西。**全部实验在纯 CPU 上完成，不需要显卡。**
 
-## 五个模块
+## 第二阶段：从"能跑"到"能做好"（M1–M5）
 
 | 目录 | 模块 | 核心问题 | 关键文件 |
 |---|---|---|---|
@@ -13,6 +13,13 @@
 | [M3_RAG](M3_RAG/) | 检索增强 | RAG 的门槛在检索技术还是在模型容量？ | `retriever_*.py` `rag_pipeline.py` |
 | [M4_工具调用](M4_工具调用/) | tool_calls | 工具定义要占多少上下文？ | `tools.py` `tool_loop.py` |
 | [M5_服务化](M5_服务化/) | HTTP 服务 | 从"能跑"到"能当服务用"差什么？ | `serve_model.py` `evaluate.py` |
+
+## 第三阶段：理解原理与优化（M6、M8）
+
+| 目录 | 模块 | 核心问题 | 关键文件 |
+|---|---|---|---|
+| [M6_训练原理](M6_训练原理/) | 训练三段论 | 数据格式怎么影响模型行为？loss 算在哪里？ | `inspect_sft_format.py` `make_tool_training_data.py` |
+| [M8_上下文优化](M8_上下文优化/) | 工具检索 | 100 个工具怎么装进上下文？ | `tool_calling_demo.py` `weather_demo.py` `tool_library.py` |
 
 ## 环境
 
