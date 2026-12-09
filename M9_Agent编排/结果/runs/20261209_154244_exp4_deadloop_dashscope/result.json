@@ -1,0 +1,41 @@
+{
+  "experiment": "exp4_deadloop",
+  "provider": "dashscope",
+  "results": [
+    {
+      "id": "F1",
+      "scenario": "工具永远返回相同错误",
+      "expected": "无进展检测",
+      "steps": 3,
+      "stopped_by": null,
+      "triggered": null,
+      "gave_up": true,
+      "passed": true
+    },
+    {
+      "id": "F2",
+      "scenario": "模型反复调用",
+      "expected": "重复检测 / 无进展",
+      "steps": 3,
+      "stopped_by": null,
+      "triggered": null,
+      "gave_up": true,
+      "passed": true
+    },
+    {
+      "id": "F3",
+      "scenario": "任务无解",
+      "expected": "最大步数 / 模型放弃",
+      "steps": 2,
+      "stopped_by": null,
+      "triggered": null,
+      "gave_up": true,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "deadloop_rate": 0.0
+  }
+}

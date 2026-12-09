@@ -1,0 +1,26 @@
+{
+  "experiment": "exp5_full_agent",
+  "provider": "dashscope",
+  "goal": "调研《葬送的芙莉莲》《孤独摇滚》《进击的巨人》各自由哪家公司制作，找出制作公司中哪家成立最早（Madhouse 1972、CloverWorks 2018、WIT STUDIO 2012、MAPPA 2011），并算一下距今多少年",
+  "round1": {
+    "answer": null,
+    "crashed": true,
+    "new_steps": 4,
+    "total_steps": 4
+  },
+  "round2": {
+    "answer": "调研结果如下：\n\n**各动漫制作公司**\n| 动漫 | 制作公司 | 播出年份 | 集数 |\n|---|---|---|---|\n| 葬送的芙莉莲 | Madhouse | 2023 | 28 |\n| 孤独摇滚 | CloverWorks | 2022 | 12 |\n| 进击的巨人 | WIT STUDIO / MAPPA | 2013 | 87 |\n\n**成立最早的公司**\n\n比较四家公司的成立年份：\n- Madhouse：1972 年 ✅ 最早\n- MAPPA：2011 年\n- WIT STUDIO：2012 年\n- CloverWorks：2018 年\n\n成立最早的是 **Madhouse（1972 年）**，也就是《葬送的芙莉莲》的制作公司。\n\n**距今年数**\n\n当前时间为 2026 年 12 月 9 日，2026 − 1972 = **54 年**，即 Madhouse 成立至今已有 54 年历史。",
+    "crashed": false,
+    "new_steps": 1,
+    "total_steps": 5,
+    "elapsed": 5.04
+  },
+  "resume_works": true,
+  "answer_checks": {
+    "提到芙莉莲的公司(Madhouse)": true,
+    "提到孤独摇滚的公司(CloverWorks)": true,
+    "提到进击的巨人的公司": true,
+    "做了年龄计算(54年)": true
+  },
+  "answer_hit": 4
+}

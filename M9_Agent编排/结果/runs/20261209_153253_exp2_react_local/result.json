@@ -1,0 +1,108 @@
+{
+  "experiment": "exp2_react_loop",
+  "provider": "local",
+  "results": [
+    {
+      "id": "T1",
+      "question": "帮我算 15 乘 4，现在几点了",
+      "answer": "15乘以4的结果是60，现在的时间是[get_time()返回的时间]。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "calculator",
+          "{\"expression\": \"15 * 4\"}"
+        ]
+      ],
+      "parse_failures": 0,
+      "elapsed": 14.05,
+      "prompt_tokens": 786,
+      "stopped_by": null,
+      "keyword_score": 50
+    },
+    {
+      "id": "T2",
+      "question": "查一下《葬送的芙莉莲》的制作公司",
+      "answer": "《葬送的芙莉莲》的制作公司是Madhouse。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"葬送的芙莉莲\"}"
+        ]
+      ],
+      "parse_failures": 0,
+      "elapsed": 16.62,
+      "prompt_tokens": 813,
+      "stopped_by": null,
+      "keyword_score": 100
+    },
+    {
+      "id": "T3",
+      "question": "《葬送的芙莉莲》是哪年播出的？算一下距今多少年",
+      "answer": "《葬送的芙莉莲》是在2023年播出的，距今已经过去了0年。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"葬送的芙莉莲\"}"
+        ]
+      ],
+      "parse_failures": 0,
+      "elapsed": 20.38,
+      "prompt_tokens": 830,
+      "stopped_by": null,
+      "keyword_score": 100
+    },
+    {
+      "id": "T4",
+      "question": "《进击的巨人》和《咒术回战》分别是哪个公司做的",
+      "answer": "《进击的巨人》是由WIT STUDIO和MAPPA制作的，而《咒术回战》是由MAPPA制作的。",
+      "steps": 3,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"进击的巨人\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"咒术回战\"}"
+        ]
+      ],
+      "parse_failures": 0,
+      "elapsed": 27.93,
+      "prompt_tokens": 1369,
+      "stopped_by": null,
+      "keyword_score": 100
+    },
+    {
+      "id": "T5",
+      "question": "《葬送的芙莉莲》《孤独摇滚》《进击的巨人》这三部，哪部的制作公司做的作品最多？",
+      "answer": "根据查询结果，《葬送的芙莉莲》的制作公司是Madhouse，制作了28集；《孤独摇滚》的制作公司是CloverWorks，制作了12集；《进击的巨人》的制作公司是WIT STUDIO / MAPPA，制作了87集。因此，《进击的巨人》的制作公司做的作品最多。",
+      "steps": 4,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"《葬送的芙莉莲》制作公司\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"《孤独摇滚》制作公司\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"《进击的巨人》制作公司\"}"
+        ]
+      ],
+      "parse_failures": 0,
+      "elapsed": 36.46,
+      "prompt_tokens": 2036,
+      "stopped_by": null,
+      "keyword_score": 100
+    }
+  ],
+  "summary": {
+    "correct": 4,
+    "total": 5,
+    "parse_failures": 0
+  }
+}

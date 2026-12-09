@@ -1,0 +1,41 @@
+{
+  "experiment": "exp3_sub_agent",
+  "provider": "dashscope",
+  "single": {
+    "answer": "根据知识库检索结果，三部动漫的制作公司如下：\n\n| 动漫 | 制作公司 | 播出年份 | 集数 |\n|------|----------|----------|------|\n| 葬送的芙莉莲 | Madhouse | 2023 | 28 集 |\n| 孤独摇滚 | CloverWorks | 2022 | 12 集 |\n| 进击的巨人 | WIT STUDIO / MAPPA | 2013 | 87 集 |\n\n**关于\"谁做的作品最多\"：**\n\n- 如果按**作品数量**算：这三部分别由不同公司制作（Madhouse、CloverWorks、WIT STUDIO/MAPPA 各一部），在这三部范围内是平手，没有哪家更多。\n- 如果按**制作的集数（工作量）**算：《进击的巨人》共 87 集，远超其他两部（28 + 12 = 40 集），因此 **WIT STUDIO / MAPPA** 制作的集数最多。\n\n需要说明的是，知识库仅包含这五部动漫的信息，无法反映各公司在全部作品中的真实产量。",
+    "steps": 2,
+    "tool_calls": 3,
+    "peak_tokens": 163,
+    "final_tokens": 163,
+    "elapsed": 8.89
+  },
+  "master": {
+    "answer": "## 答案：《葬送的芙莉莲》的制作公司 **Madhouse** 作品最多\n\n### 理由：比较四家公司的成立时间与产量\n\n| 制作公司 | 对应作品 | 成立时间 | 大致作品量级 |\n|---|---|",
+    "sub_agents": 3,
+    "sub_stats": [
+      {
+        "conclusion": "《葬送的芙莉莲》的相关信息如下：\n\n- **制作公司**：Madhouse（マッドハウス）\n- **播出年份**：2023 年\n- **集数**：28 集\n\n如果还想了解其他动漫的信息，随时告诉我～",
+        "steps": 2,
+        "peak_tokens": 60
+      },
+      {
+        "conclusion": "《孤独摇滚》的相关信息如下：\n\n- **制作公司**：CloverWorks\n- **播出年份**：2022 年\n- **集数**：12 集\n\n如果还想了解其他动漫的信息，随时告诉我～",
+        "steps": 2,
+        "peak_tokens": 60
+      },
+      {
+        "conclusion": "《进击的巨人》的相关信息如下：\n\n- **制作公司**：WIT STUDIO / MAPPA（前三季由 WIT STUDIO 制作，最终季由 MAPPA 接手）\n- **首播年份**：2013 年\n- **总集数**：87 集\n\n如果还想了解其他动漫的信息，随时告诉我！",
+        "steps": 2,
+        "peak_tokens": 63
+      }
+    ],
+    "master_tokens": 296,
+    "elapsed": 21.63
+  },
+  "comparison": {
+    "single_peak": 163,
+    "master_tokens": 296,
+    "saved_pct": -81.6,
+    "sub_peak_sum": 183
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "experiment": "exp1_native",
+  "provider": "dashscope",
+  "model": "qwen4-max",
+  "started": "2026-12-09 16:09:40",
+  "elapsed_seconds": 27.4,
+  "results": [
+    {
+      "id": "T1",
+      "question": "帮我算 15 乘 4，现在几点了",
+      "answer": "结果如下：\n\n- **15 × 4 = 60**\n- 现在时间是 **2026年12月9日（周三）16:09**",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "calculator",
+          "{\"expression\": \"15*4\"}"
+        ],
+        [
+          "get_time",
+          "{}"
+        ]
+      ],
+      "elapsed": 4.4,
+      "stopped_by": null,
+      "keyword_score": 100,
+      "missing": []
+    },
+    {
+      "id": "T2",
+      "question": "查一下《葬送的芙莉莲》的制作公司",
+      "answer": "《葬送的芙莉莲》的制作公司是 **Madhouse（マッドハウス）**。\n\n补充信息：该动画于 **2023 年**播出，共 **28 集**。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"芙莉莲\"}"
+        ]
+      ],
+      "elapsed": 3.93,
+      "stopped_by": null,
+      "keyword_score": 100,
+      "missing": []
+    },
+    {
+      "id": "T3",
+      "question": "《葬送的芙莉莲》是哪年播出的？算一下距今多少年",
+      "answer": "《葬送的芙莉莲》于 **2023 年**播出，由 Madhouse 制作，共 28 集。\n\n当前是 2026 年，距今已有 **3 年**（2026 − 2023 = 3）。",
+      "steps": 3,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"芙莉莲\"}"
+        ],
+        [
+          "get_time",
+          "{}"
+        ],
+        [
+          "calculator",
+          "{\"expression\": \"2026-2023\"}"
+        ]
+      ],
+      "elapsed": 5.62,
+      "stopped_by": null,
+      "keyword_score": 100,
+      "missing": []
+    },
+    {
+      "id": "T4",
+      "question": "《进击的巨人》和《咒术回战》分别是哪个公司做的",
+      "answer": "两部作品的制作公司如下：\n\n- **《进击的巨人》**：由 **WIT STUDIO / MAPPA** 制作（前三季由 WIT STUDIO 负责，最终季转由 MAPPA 接手），2013 年开播，共 87 集。\n- **《咒术回战》**：由 **MAPPA** 制作，2020 年开播，共 47 集。\n\n有趣的是，MAPPA 同时参与了这两部作品的制作。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"进击的巨人\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"咒术回战\"}"
+        ]
+      ],
+      "elapsed": 4.91,
+      "stopped_by": null,
+      "keyword_score": 100,
+      "missing": []
+    },
+    {
+      "id": "T5",
+      "question": "《葬送的芙莉莲》《孤独摇滚》《进击的巨人》这三部，哪部的制作公司做的作品最多？",
+      "answer": "查询结果如下：\n\n| 作品 | 制作公司 | 播出年份 | 集数 |\n|------|----------|----------|------|\n| 葬送的芙莉莲 | Madhouse | 2023 | 28 |\n| 孤独摇滚 | CloverWorks | 2022 | 12 |\n| 进击的巨人 | WIT STUDIO / MAPPA | 2013 | 87 |\n\n关于\"哪家制作公司做的作品最多\"：知识库中只包含各作品的制作公司、年份和集数，没有各公司的作品总量数据。不过根据一般常识可以判断：\n\n**Madhouse（《葬送的芙莉莲》的制作公司）作品数量最多。** 它成立于1972年，是日本老牌动画公司，五十多年来制作了数百部作品（如《死亡笔记》《一拳超人》第一季、《穿越时空的少女》等）。相比之下，CloverWorks（2018年独立）、MAPPA（2011年成立）、WIT STUDIO（2012年成立）都年轻得多，作品总量远不及 Madhouse。\n\n如果你是想比较这三部作品本身的集数，那最多的是《进击的巨人》（87集）。",
+      "steps": 2,
+      "tool_calls": [
+        [
+          "search_knowledge",
+          "{\"query\": \"芙莉莲\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"孤独摇滚\"}"
+        ],
+        [
+          "search_knowledge",
+          "{\"query\": \"进击的巨人\"}"
+        ]
+      ],
+      "elapsed": 8.53,
+      "stopped_by": null,
+      "keyword_score": 100,
+      "missing": []
+    }
+  ],
+  "max_steps": 10,
+  "task_count": 5,
+  "summary": {
+    "fully_correct": 5,
+    "partial": 0,
+    "failed": 0,
+    "stuck": 0,
+    "avg_steps": 2.2
+  },
+  "_run_dir": "<PROJECT_ROOT>/M9_Agent编排",
+  "_log_file": "<PROJECT_ROOT>/M9_Agent编排"
+}

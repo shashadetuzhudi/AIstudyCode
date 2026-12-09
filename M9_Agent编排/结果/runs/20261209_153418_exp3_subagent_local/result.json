@@ -1,0 +1,41 @@
+{
+  "experiment": "exp3_sub_agent",
+  "provider": "local",
+  "single": {
+    "answer": "根据查询结果：\n\n- 《葬送的芙莉莲》的制作公司是Madhouse。\n- 《孤独摇滚》的制作公司是CloverWorks。\n- 《进击的巨人》的制作公司是WIT STUDIO / MAPPA。\n\n接下来，我们来统计一下这些制作公司各自的作品数量。Madhouse制作了1部作品，CloverWorks制作了1部作品，WIT STUDIO / MAPPA制作了1部作品。因此，没有制作公司制作的作品数量最多，因为它们制作的作品数量相同。",
+    "steps": 2,
+    "tool_calls": 3,
+    "peak_tokens": 163,
+    "final_tokens": 163,
+    "elapsed": 32.71
+  },
+  "master": {
+    "answer": "根据提供的信息，我们可以统计每家制作公司参与的作品数量：\n\n1. Madhouse：参与制作了《葬送的芙莉莲》，1部作品。\n2. CloverWorks：参与制作了《孤独摇滚》，1部作品。\n3. WIT STUDIO：参与制作了《进击的巨人》，1部作品。\n4. MAPPA：参与制作了《进击的巨人》，1部作品。\n\n从上述统计可以看出，每家制作公司目前只参与了1部作品的制作，因此没有哪家制作公司的作品数量超过其他公司。所以，根据现有信息，这三部动漫的制作公司做的作品数量相同，没有哪部动漫的制作公司做的作品最多。",
+    "sub_agents": 3,
+    "sub_stats": [
+      {
+        "conclusion": "《葬送的芙莉莲》的制作公司是Madhouse，播出年份是2023年。",
+        "steps": 2,
+        "peak_tokens": 60
+      },
+      {
+        "conclusion": "《孤独摇滚》的制作公司是CloverWorks，播出年份是2022年。",
+        "steps": 2,
+        "peak_tokens": 60
+      },
+      {
+        "conclusion": "《进击的巨人》的制作公司是WIT STUDIO和MAPPA，播出年份是2013年。",
+        "steps": 2,
+        "peak_tokens": 63
+      }
+    ],
+    "master_tokens": 176,
+    "elapsed": 52.09
+  },
+  "comparison": {
+    "single_peak": 163,
+    "master_tokens": 176,
+    "saved_pct": -8.0,
+    "sub_peak_sum": 183
+  }
+}

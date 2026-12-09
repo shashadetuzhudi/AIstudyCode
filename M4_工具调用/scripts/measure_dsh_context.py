@@ -15,7 +15,7 @@ measure_dsh_context.py —— 统计 DSH 会话的上下文构成
 import os
 import re
 
-PRESET = r"C:\Users\LCY\.dsh\.agent-presets\redteam\agent.cordis.yml"
+PRESET = os.path.expandvars(r"%USERPROFILE%\.dsh\.agent-presets\redteam\agent.cordis.yml")
 
 
 def count_han(text):

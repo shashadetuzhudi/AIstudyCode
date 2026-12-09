@@ -1,0 +1,114 @@
+{
+  "local": {
+    "available": true,
+    "config": {
+      "provider": "local",
+      "base_url": "http://127.0.0.1:8083/v1",
+      "model": "local-7b",
+      "timeout": 300,
+      "experiment": {
+        "max_steps": 10,
+        "max_repeat": 2,
+        "max_no_progress": 2,
+        "temperature": 0.1,
+        "max_tokens": 400
+      }
+    },
+    "results": [
+      {
+        "id": "S1",
+        "question": "查一下《葬送的芙莉莲》的制作公司",
+        "answer": "《葬送的芙莉莲》的制作公司是Madhouse，播出年份是2023年，总共有28集。",
+        "steps": 2,
+        "tool_calls": [
+          [
+            "search_knowledge",
+            "{\"query\": \"葬送的芙莉莲\"}"
+          ]
+        ],
+        "elapsed": 9.85,
+        "score": 100,
+        "provider": "local",
+        "model": "local-7b"
+      },
+      {
+        "id": "S2",
+        "question": "《葬送的芙莉莲》是哪年播出的？算一下距今多少年",
+        "answer": "《葬送的芙莉莲》是在2023年播出的，距离现在有3年。",
+        "steps": 2,
+        "tool_calls": [
+          [
+            "search_knowledge",
+            "{\"query\": \"葬送的芙莉莲\"}"
+          ],
+          [
+            "calculator",
+            "{\"expression\": \"2023-2020\"}"
+          ]
+        ],
+        "elapsed": 15.67,
+        "score": 100,
+        "provider": "local",
+        "model": "local-7b"
+      }
+    ]
+  },
+  "dashscope": {
+    "available": true,
+    "config": {
+      "provider": "dashscope",
+      "base_url": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
+      "model": "qwen4-max",
+      "timeout": 120,
+      "experiment": {
+        "max_steps": 10,
+        "max_repeat": 2,
+        "max_no_progress": 2,
+        "temperature": 0.1,
+        "max_tokens": 400
+      }
+    },
+    "results": [
+      {
+        "id": "S1",
+        "question": "查一下《葬送的芙莉莲》的制作公司",
+        "answer": "《葬送的芙莉莲》的制作公司是 **Madhouse**（マッドハウス）。\n\n补充信息：该作于 **2023 年**播出，共 **28 集**。Madhouse 是一家知名日本动画公司，代表作还包括《一拳超人》（第一季）、《死亡笔记》等。",
+        "steps": 2,
+        "tool_calls": [
+          [
+            "search_knowledge",
+            "{\"query\": \"芙莉莲\"}"
+          ]
+        ],
+        "elapsed": 7.49,
+        "score": 100,
+        "provider": "dashscope",
+        "model": "qwen4-max"
+      },
+      {
+        "id": "S2",
+        "question": "《葬送的芙莉莲》是哪年播出的？算一下距今多少年",
+        "answer": "《葬送的芙莉莲》于 **2023 年**播出，由 Madhouse 制作，共 28 集。\n\n当前是 2026 年，距今已经 **3 年**了。",
+        "steps": 3,
+        "tool_calls": [
+          [
+            "search_knowledge",
+            "{\"query\": \"芙莉莲\"}"
+          ],
+          [
+            "get_time",
+            "{}"
+          ],
+          [
+            "calculator",
+            "{\"expression\": \"2026-2023\"}"
+          ]
+        ],
+        "elapsed": 5.91,
+        "score": 100,
+        "provider": "dashscope",
+        "model": "qwen4-max"
+      }
+    ]
+  }
+}
