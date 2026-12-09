@@ -260,7 +260,7 @@ def main():
                         help="只测路由，不调模型")
     parser.add_argument("--top-k-list", default="1,3,5,10",
                         help="要测的 Top-K 列表")
-    parser.add_argument("--threshold", type=float, default=0.35,
+    parser.add_argument("--threshold", type=float, default=0.48,
                         help="相似度阈值（闲聊题返回空的依据）")
     args = parser.parse_args()
 

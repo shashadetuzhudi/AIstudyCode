@@ -1,0 +1,102 @@
+{
+  "tool_count": 100,
+  "case_count": 23,
+  "results": [
+    {
+      "model": "bge-small",
+      "dim": 512,
+      "size_mb": 183.3,
+      "load_time": 7.26,
+      "encode_time": 0.97,
+      "query_ms": 7.5,
+      "threshold": 0.48,
+      "per_k": {
+        "1": {
+          "hit": 13,
+          "hit_rate": 87.0,
+          "full_hit_rate": 80.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        },
+        "3": {
+          "hit": 15,
+          "hit_rate": 100.0,
+          "full_hit_rate": 100.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        },
+        "5": {
+          "hit": 15,
+          "hit_rate": 100.0,
+          "full_hit_rate": 100.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        }
+      }
+    },
+    {
+      "model": "bge-m3",
+      "dim": 1024,
+      "size_mb": 4374.8,
+      "load_time": 1.52,
+      "encode_time": 17.38,
+      "query_ms": 89.1,
+      "threshold": 0.55,
+      "per_k": {
+        "1": {
+          "hit": 9,
+          "hit_rate": 60.0,
+          "full_hit_rate": 53.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        },
+        "3": {
+          "hit": 9,
+          "hit_rate": 60.0,
+          "full_hit_rate": 60.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        },
+        "5": {
+          "hit": 9,
+          "hit_rate": 60.0,
+          "full_hit_rate": 60.0,
+          "fp": 0,
+          "fp_rate": 0.0
+        }
+      }
+    },
+    {
+      "model": "qwen3",
+      "dim": 1024,
+      "size_mb": 1151.6,
+      "load_time": 1.91,
+      "encode_time": 27.09,
+      "query_ms": 146.6,
+      "threshold": 0.2,
+      "per_k": {
+        "1": {
+          "hit": 0,
+          "hit_rate": 0.0,
+          "full_hit_rate": 0.0,
+          "fp": 8,
+          "fp_rate": 100.0
+        },
+        "3": {
+          "hit": 0,
+          "hit_rate": 0.0,
+          "full_hit_rate": 0.0,
+          "fp": 8,
+          "fp_rate": 100.0
+        },
+        "5": {
+          "hit": 1,
+          "hit_rate": 7.0,
+          "full_hit_rate": 7.0,
+          "fp": 8,
+          "fp_rate": 100.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "strategy": "sliding",
+  "results": [
+    {
+      "keep_turns": 2,
+      "sent_messages": 4,
+      "sent_tokens": 144,
+      "reply": "您没有提供具体的信息，所以我无法记得您的名字和具体的工作内容。您可以告诉我更多细节，以便我更好地帮助您。",
+      "facts_score": 0,
+      "facts_details": {
+        "name": false,
+        "occupation": false,
+        "project": false,
+        "tech_stack": false
+      },
+      "elapsed": 5.99
+    },
+    {
+      "keep_turns": 3,
+      "sent_messages": 6,
+      "sent_tokens": 215,
+      "reply": "您刚才提到的内容是关于缓存策略和一致性问题，但没有提供您的具体姓名或工作内容。如果您有其他技术问题或需要进一步的帮助，请告诉我，我会尽力提供支持。",
+      "facts_score": 0,
+      "facts_details": {
+        "name": false,
+        "occupation": false,
+        "project": false,
+        "tech_stack": false
+      },
+      "elapsed": 6.0
+    },
+    {
+      "keep_turns": 5,
+      "sent_messages": 10,
+      "sent_tokens": 352,
+      "reply": "您之前没有提供具体信息，但从对话内容来看，您是一名正在优化系统性能的开发者或数据库管理员。至于您的名字，对话中没有提及。如果您愿意分享更多信息，我会更好地帮助您。",
+      "facts_score": 0,
+      "facts_details": {
+        "name": false,
+        "occupation": false,
+        "project": false,
+        "tech_stack": false
+      },
+      "elapsed": 6.12
+    },
+    {
+      "keep_turns": 8,
+      "sent_messages": 16,
+      "sent_tokens": 531,
+      "reply": "您之前没有提供具体信息，但从对话内容来看，您是一名数据库管理员或开发人员，正在处理索引和查询优化的问题。如果您有其他具体问题或需要进一步的帮助，请告诉我！",
+      "facts_score": 0,
+      "facts_details": {
+        "name": false,
+        "occupation": false,
+        "project": false,
+        "tech_stack": false
+      },
+      "elapsed": 6.83
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "strategy": "facts",
+  "results": [
+    {
+      "keep_turns": 2,
+      "sent_messages": 5,
+      "sent_tokens": 296,
+      "extracted_facts": {
+        "name": "张三",
+        "occupation": "Python 后端工程师",
+        "project": "好物商城",
+        "tech_stack": [
+          "FastAPI",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "other": [
+          "今天天气不错",
+          "中午吃了碗牛肉面",
+          "最近加班有点多",
+          "周末想去爬山",
+          "公司最近在招人",
+          "我们数据库最近查询有点慢",
+          "已经加了索引了",
+          "EXPLAIN 显示没走索引",
+          "ANALYZE 过了还是不行"
+        ]
+      },
+      "extract_quality_score": 100,
+      "extract_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "reply": "当然记得。你叫张三，是一名Python后端工程师，正在开发好物商城项目。你使用的技术栈包括FastAPI、PostgreSQL和Redis。最近，你们团队遇到了数据库查询速度慢的问题，已经加了索引但效果不明显，`EXPLAIN` 显示没有使用索引，`ANALYZE` 也没有改善情况。",
+      "answer_score": 100,
+      "answer_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "extract_time": 15.1
+    },
+    {
+      "keep_turns": 3,
+      "sent_messages": 7,
+      "sent_tokens": 367,
+      "extracted_facts": {
+        "name": "张三",
+        "occupation": "Python 后端工程师",
+        "project": "好物商城",
+        "tech_stack": [
+          "FastAPI",
+          "PostgreSQL",
+          "Redis"
+        ],
+        "other": [
+          "今天天气不错",
+          "中午吃了碗牛肉面",
+          "最近加班有点多",
+          "周末想去爬山",
+          "公司最近在招人",
+          "我们数据库最近查询有点慢",
+          "已经加了索引了",
+          "EXPLAIN 显示没走索引",
+          "ANALYZE 过了还是不行"
+        ]
+      },
+      "extract_quality_score": 100,
+      "extract_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "reply": "当然记得。你叫张三，是一名 Python 后端工程师，正在开发好物商城项目。你的技术栈包括 FastAPI、PostgreSQL 和 Redis。最近你们的数据库查询有些慢，已经加了索引但效果不明显。",
+      "answer_score": 100,
+      "answer_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "extract_time": 16.5
+    }
+  ]
+}

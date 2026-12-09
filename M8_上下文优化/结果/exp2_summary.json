@@ -1,0 +1,73 @@
+{
+  "strategy": "summary",
+  "results": [
+    {
+      "keep_turns": 2,
+      "summary_target": 60,
+      "sent_messages": 5,
+      "sent_tokens": 203,
+      "summary": "张三是Python后端工程师，负责「好物商城」项目，使用FastAPI+PostgreSQL+Redis，因查询慢已加索引并考虑缓存优化。",
+      "reply": "当然记得，您叫张三，是一名Python后端工程师，负责「好物商城」项目，使用FastAPI、PostgreSQL和Redis。您正在考虑通过缓存优化来解决查询慢的问题。如果有其他问题或需要进一步的帮助，请告诉我。",
+      "facts_score": 100,
+      "facts_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "compress_time": 6.9,
+      "compress_count": 1
+    },
+    {
+      "keep_turns": 2,
+      "summary_target": 100,
+      "sent_messages": 5,
+      "sent_tokens": 212,
+      "summary": "张三是Python后端工程师，负责「好物商城」项目，使用FastAPI + PostgreSQL + Redis。公司数据库查询慢，已加索引但无效，考虑缓存层优化。",
+      "reply": "当然记得，您叫张三，是一名Python后端工程师，负责「好物商城」项目，使用FastAPI + PostgreSQL + Redis。公司数据库查询慢，考虑通过缓存层优化来解决。如果您有其他问题或需要进一步的帮助，请告诉我。",
+      "facts_score": 100,
+      "facts_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "compress_time": 9.3,
+      "compress_count": 1
+    },
+    {
+      "keep_turns": 3,
+      "summary_target": 60,
+      "sent_messages": 7,
+      "sent_tokens": 284,
+      "summary": "张三是Python后端工程师，负责「好物商城」项目，使用FastAPI+PostgreSQL+Redis，因查询慢已排查索引、统计信息，考虑缓存和读写分离优化。",
+      "reply": "您之前提到自己是张三，是一名Python后端工程师，负责「好物商城」项目，使用FastAPI+PostgreSQL+Redis。您正在考虑通过添加缓存层来优化查询性能。",
+      "facts_score": 100,
+      "facts_details": {
+        "name": true,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "compress_time": 7.4,
+      "compress_count": 1
+    },
+    {
+      "keep_turns": 3,
+      "summary_target": 100,
+      "sent_messages": 7,
+      "sent_tokens": 283,
+      "summary": "张三是Python后端工程师，负责「好物商城」项目，使用FastAPI + PostgreSQL + Redis。数据库查询慢，已加索引但无效，考虑缓存和优化查询。",
+      "reply": "您之前提到自己是「好物商城」项目的 Python 后端工程师，负责使用 FastAPI + PostgreSQL + Redis 进行开发。您目前遇到的问题是数据库查询慢，考虑通过缓存和优化查询来解决。您刚才决定先尝试添加缓存层。请问您接下来具体想怎么操作？",
+      "facts_score": 75,
+      "facts_details": {
+        "name": false,
+        "occupation": true,
+        "project": true,
+        "tech_stack": true
+      },
+      "compress_time": 7.4,
+      "compress_count": 1
+    }
+  ]
+}

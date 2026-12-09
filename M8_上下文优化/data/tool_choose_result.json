@@ -1,0 +1,121 @@
+{
+  "model": "qwen3",
+  "top_k": 3,
+  "threshold": 0.42,
+  "summary": {
+    "total": 8,
+    "correct": 8,
+    "multi_call": 0,
+    "no_call": 1
+  },
+  "details": [
+    {
+      "q": "北京今天天气怎么样",
+      "expect": "get_weather",
+      "retrieved": [
+        "get_weather",
+        "get_aqi",
+        "get_forecast"
+      ],
+      "called": [
+        "get_weather"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 6.53
+    },
+    {
+      "q": "北京空气质量如何",
+      "expect": "get_aqi",
+      "retrieved": [
+        "get_aqi"
+      ],
+      "called": [
+        "get_aqi"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 4.18
+    },
+    {
+      "q": "明天会下雨吗",
+      "expect": "get_forecast",
+      "retrieved": [
+        "get_forecast",
+        "get_weather",
+        "get_historical_weather"
+      ],
+      "called": [
+        "get_forecast"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 3.76
+    },
+    {
+      "q": "去年今天天气怎么样",
+      "expect": "get_historical_weather",
+      "retrieved": [
+        "get_historical_weather",
+        "get_weather",
+        "get_forecast"
+      ],
+      "called": [
+        "get_historical_weather"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 9.34
+    },
+    {
+      "q": "今天几点日落",
+      "expect": "get_sunrise_sunset",
+      "retrieved": [
+        "get_sunrise_sunset"
+      ],
+      "called": [
+        "get_sunrise_sunset"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 4.55
+    },
+    {
+      "q": "现在几点了",
+      "expect": "get_time",
+      "retrieved": [
+        "get_time",
+        "get_sunrise_sunset",
+        "timezone_convert"
+      ],
+      "called": [
+        "get_time"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 10.02
+    },
+    {
+      "q": "帮我算一下 17 乘 23",
+      "expect": "calculator",
+      "retrieved": [
+        "calculator"
+      ],
+      "called": [
+        "calculator"
+      ],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 3.31
+    },
+    {
+      "q": "你好",
+      "expect": null,
+      "retrieved": [],
+      "called": [],
+      "correct": true,
+      "multi_call": false,
+      "elapsed": 1.51
+    }
+  ]
+}

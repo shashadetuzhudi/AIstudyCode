@@ -1,14 +1,14 @@
 {
   "tool_count": 100,
-  "full_tokens": 13103,
-  "threshold": 0.35,
+  "full_tokens": 13134,
+  "threshold": 0.48,
   "strategies": [
     {
       "name": "全给 100 个",
       "hit_rate": 80.0,
       "full_hit_rate": 80.0,
       "false_pos": 4,
-      "avg_tokens": 13103.0,
+      "avg_tokens": 13134.0,
       "results": [
         {
           "q": "帮我算一下 17 乘 23 等于多少",
@@ -118,7 +118,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -236,7 +236,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -354,7 +354,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -472,7 +472,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -590,7 +590,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -708,7 +708,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -826,7 +826,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -944,7 +944,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1062,7 +1062,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1181,7 +1181,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1300,7 +1300,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1418,7 +1418,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1538,7 +1538,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1659,7 +1659,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1779,7 +1779,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -1899,7 +1899,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": true,
           "full_hit": true,
           "false_pos": false,
@@ -2016,7 +2016,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": false,
           "full_hit": false,
           "false_pos": true,
@@ -2130,7 +2130,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": false,
           "full_hit": false,
           "false_pos": true,
@@ -2244,7 +2244,7 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": false,
           "full_hit": false,
           "false_pos": true,
@@ -2358,10 +2358,1842 @@
             "image_info",
             "compress_zip"
           ],
-          "tokens": 13103,
+          "tokens": 13134,
           "hit": false,
           "full_hit": false,
           "false_pos": true,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        }
+      ]
+    },
+    {
+      "name": "检索 Top-1",
+      "hit_rate": 80.0,
+      "full_hit_rate": 45.0,
+      "false_pos": 0,
+      "avg_tokens": 107.0,
+      "results": [
+        {
+          "q": "帮我算一下 17 乘 23 等于多少",
+          "type": "明确",
+          "expect": [
+            "calculator"
+          ],
+          "got": [
+            "calculator"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "calculator"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "5 公里等于多少米",
+          "type": "明确",
+          "expect": [
+            "unit_convert"
+          ],
+          "got": [
+            "unit_convert"
+          ],
+          "tokens": 192,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "unit_convert"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "现在几点了",
+          "type": "明确",
+          "expect": [
+            "get_time"
+          ],
+          "got": [
+            "get_time"
+          ],
+          "tokens": 82,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_time"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "2024年1月1日到今天过了多少天",
+          "type": "明确",
+          "expect": [
+            "date_diff"
+          ],
+          "got": [
+            "date_diff"
+          ],
+          "tokens": 140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "date_diff"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "北京今天天气怎么样",
+          "type": "明确",
+          "expect": [
+            "get_weather"
+          ],
+          "got": [
+            "get_aqi"
+          ],
+          "tokens": 112,
+          "hit": false,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [],
+          "missed": [
+            "get_weather"
+          ],
+          "extra": [
+            "get_aqi"
+          ]
+        },
+        {
+          "q": "上海空气质量如何",
+          "type": "明确",
+          "expect": [
+            "get_aqi"
+          ],
+          "got": [
+            "get_weather"
+          ],
+          "tokens": 133,
+          "hit": false,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [],
+          "missed": [
+            "get_aqi"
+          ],
+          "extra": [
+            "get_weather"
+          ]
+        },
+        {
+          "q": "读一下 config.json 的内容",
+          "type": "明确",
+          "expect": [
+            "read_file"
+          ],
+          "got": [
+            "read_file"
+          ],
+          "tokens": 138,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "read_file"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "找一下所有 py 文件",
+          "type": "明确",
+          "expect": [
+            "search_file"
+          ],
+          "got": [
+            "search_file"
+          ],
+          "tokens": 185,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "search_file"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "这个数据库里有哪些表",
+          "type": "明确",
+          "expect": [
+            "list_tables"
+          ],
+          "got": [
+            "list_tables"
+          ],
+          "tokens": 101,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "list_tables"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "查一下 users 表有多少条记录",
+          "type": "明确",
+          "expect": [
+            "sql_query",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "count_rows"
+          ],
+          "missed": [
+            "sql_query"
+          ],
+          "extra": []
+        },
+        {
+          "q": "搜一下最近的 AI 新闻",
+          "type": "明确",
+          "expect": [
+            "web_search"
+          ],
+          "got": [
+            "web_search"
+          ],
+          "tokens": 170,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "web_search"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "把这段话翻译成英文",
+          "type": "明确",
+          "expect": [
+            "translate"
+          ],
+          "got": [
+            "translate"
+          ],
+          "tokens": 140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "translate"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "读取 data.csv，统计里面有多少行",
+          "type": "多工具",
+          "expect": [
+            "read_file",
+            "text_stats",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "count_rows"
+          ],
+          "missed": [
+            "read_file",
+            "text_stats"
+          ],
+          "extra": []
+        },
+        {
+          "q": "查一下服务器内存还剩多少，然后告诉我现在几点",
+          "type": "多工具",
+          "expect": [
+            "get_memory_info",
+            "get_time"
+          ],
+          "got": [
+            "get_memory_info"
+          ],
+          "tokens": 81,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "get_memory_info"
+          ],
+          "missed": [
+            "get_time"
+          ],
+          "extra": []
+        },
+        {
+          "q": "把这个 JSON 格式化一下，然后保存到文件",
+          "type": "多工具",
+          "expect": [
+            "format_json",
+            "write_file"
+          ],
+          "got": [
+            "copy_file"
+          ],
+          "tokens": 128,
+          "hit": false,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [],
+          "missed": [
+            "format_json",
+            "write_file"
+          ],
+          "extra": [
+            "copy_file"
+          ]
+        },
+        {
+          "q": "搜索一下所有含 TODO 的文件，把结果写进 report.txt",
+          "type": "多工具",
+          "expect": [
+            "grep_content",
+            "write_file"
+          ],
+          "got": [
+            "export_csv"
+          ],
+          "tokens": 135,
+          "hit": false,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [],
+          "missed": [
+            "grep_content",
+            "write_file"
+          ],
+          "extra": [
+            "export_csv"
+          ]
+        },
+        {
+          "q": "你好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "你是谁",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "谢谢，今天聊得挺开心",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "今天心情不太好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        }
+      ]
+    },
+    {
+      "name": "检索 Top-3",
+      "hit_rate": 100.0,
+      "full_hit_rate": 65.0,
+      "false_pos": 0,
+      "avg_tokens": 262.0,
+      "results": [
+        {
+          "q": "帮我算一下 17 乘 23 等于多少",
+          "type": "明确",
+          "expect": [
+            "calculator"
+          ],
+          "got": [
+            "calculator"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "calculator"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "5 公里等于多少米",
+          "type": "明确",
+          "expect": [
+            "unit_convert"
+          ],
+          "got": [
+            "unit_convert"
+          ],
+          "tokens": 192,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "unit_convert"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "现在几点了",
+          "type": "明确",
+          "expect": [
+            "get_time"
+          ],
+          "got": [
+            "get_time",
+            "date_diff"
+          ],
+          "tokens": 222,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_time"
+          ],
+          "missed": [],
+          "extra": [
+            "date_diff"
+          ]
+        },
+        {
+          "q": "2024年1月1日到今天过了多少天",
+          "type": "明确",
+          "expect": [
+            "date_diff"
+          ],
+          "got": [
+            "date_diff",
+            "lunar_date",
+            "date_add"
+          ],
+          "tokens": 428,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "date_diff"
+          ],
+          "missed": [],
+          "extra": [
+            "date_add",
+            "lunar_date"
+          ]
+        },
+        {
+          "q": "北京今天天气怎么样",
+          "type": "明确",
+          "expect": [
+            "get_weather"
+          ],
+          "got": [
+            "get_aqi",
+            "get_weather",
+            "get_historical_weather"
+          ],
+          "tokens": 387,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_weather"
+          ],
+          "missed": [],
+          "extra": [
+            "get_aqi",
+            "get_historical_weather"
+          ]
+        },
+        {
+          "q": "上海空气质量如何",
+          "type": "明确",
+          "expect": [
+            "get_aqi"
+          ],
+          "got": [
+            "get_weather",
+            "get_aqi",
+            "compare_weather"
+          ],
+          "tokens": 382,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_aqi"
+          ],
+          "missed": [],
+          "extra": [
+            "compare_weather",
+            "get_weather"
+          ]
+        },
+        {
+          "q": "读一下 config.json 的内容",
+          "type": "明确",
+          "expect": [
+            "read_file"
+          ],
+          "got": [
+            "read_file",
+            "extract_json",
+            "format_json"
+          ],
+          "tokens": 392,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "read_file"
+          ],
+          "missed": [],
+          "extra": [
+            "extract_json",
+            "format_json"
+          ]
+        },
+        {
+          "q": "找一下所有 py 文件",
+          "type": "明确",
+          "expect": [
+            "search_file"
+          ],
+          "got": [
+            "search_file",
+            "export_csv",
+            "copy_file"
+          ],
+          "tokens": 449,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "search_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file",
+            "export_csv"
+          ]
+        },
+        {
+          "q": "这个数据库里有哪些表",
+          "type": "明确",
+          "expect": [
+            "list_tables"
+          ],
+          "got": [
+            "list_tables",
+            "db_size",
+            "describe_table"
+          ],
+          "tokens": 357,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "list_tables"
+          ],
+          "missed": [],
+          "extra": [
+            "db_size",
+            "describe_table"
+          ]
+        },
+        {
+          "q": "查一下 users 表有多少条记录",
+          "type": "明确",
+          "expect": [
+            "sql_query",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "sql_query",
+            "describe_table"
+          ],
+          "tokens": 447,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "count_rows",
+            "sql_query"
+          ],
+          "missed": [],
+          "extra": [
+            "describe_table"
+          ]
+        },
+        {
+          "q": "搜一下最近的 AI 新闻",
+          "type": "明确",
+          "expect": [
+            "web_search"
+          ],
+          "got": [
+            "web_search"
+          ],
+          "tokens": 170,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "web_search"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "把这段话翻译成英文",
+          "type": "明确",
+          "expect": [
+            "translate"
+          ],
+          "got": [
+            "translate"
+          ],
+          "tokens": 140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "translate"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "读取 data.csv，统计里面有多少行",
+          "type": "多工具",
+          "expect": [
+            "read_file",
+            "text_stats",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "export_csv",
+            "sql_query"
+          ],
+          "tokens": 450,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "count_rows"
+          ],
+          "missed": [
+            "read_file",
+            "text_stats"
+          ],
+          "extra": [
+            "export_csv",
+            "sql_query"
+          ]
+        },
+        {
+          "q": "查一下服务器内存还剩多少，然后告诉我现在几点",
+          "type": "多工具",
+          "expect": [
+            "get_memory_info",
+            "get_time"
+          ],
+          "got": [
+            "get_memory_info",
+            "get_disk_info",
+            "get_cpu_info"
+          ],
+          "tokens": 275,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "get_memory_info"
+          ],
+          "missed": [
+            "get_time"
+          ],
+          "extra": [
+            "get_cpu_info",
+            "get_disk_info"
+          ]
+        },
+        {
+          "q": "把这个 JSON 格式化一下，然后保存到文件",
+          "type": "多工具",
+          "expect": [
+            "format_json",
+            "write_file"
+          ],
+          "got": [
+            "copy_file",
+            "format_json",
+            "write_file"
+          ],
+          "tokens": 409,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "format_json",
+            "write_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file"
+          ]
+        },
+        {
+          "q": "搜索一下所有含 TODO 的文件，把结果写进 report.txt",
+          "type": "多工具",
+          "expect": [
+            "grep_content",
+            "write_file"
+          ],
+          "got": [
+            "export_csv",
+            "write_file",
+            "copy_file"
+          ],
+          "tokens": 405,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "write_file"
+          ],
+          "missed": [
+            "grep_content"
+          ],
+          "extra": [
+            "copy_file",
+            "export_csv"
+          ]
+        },
+        {
+          "q": "你好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "你是谁",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "谢谢，今天聊得挺开心",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "今天心情不太好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        }
+      ]
+    },
+    {
+      "name": "检索 Top-5",
+      "hit_rate": 100.0,
+      "full_hit_rate": 65.0,
+      "false_pos": 0,
+      "avg_tokens": 390.0,
+      "results": [
+        {
+          "q": "帮我算一下 17 乘 23 等于多少",
+          "type": "明确",
+          "expect": [
+            "calculator"
+          ],
+          "got": [
+            "calculator"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "calculator"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "5 公里等于多少米",
+          "type": "明确",
+          "expect": [
+            "unit_convert"
+          ],
+          "got": [
+            "unit_convert"
+          ],
+          "tokens": 192,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "unit_convert"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "现在几点了",
+          "type": "明确",
+          "expect": [
+            "get_time"
+          ],
+          "got": [
+            "get_time",
+            "date_diff"
+          ],
+          "tokens": 222,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_time"
+          ],
+          "missed": [],
+          "extra": [
+            "date_diff"
+          ]
+        },
+        {
+          "q": "2024年1月1日到今天过了多少天",
+          "type": "明确",
+          "expect": [
+            "date_diff"
+          ],
+          "got": [
+            "date_diff",
+            "lunar_date",
+            "date_add",
+            "get_time",
+            "is_weekend"
+          ],
+          "tokens": 622,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "date_diff"
+          ],
+          "missed": [],
+          "extra": [
+            "date_add",
+            "get_time",
+            "is_weekend",
+            "lunar_date"
+          ]
+        },
+        {
+          "q": "北京今天天气怎么样",
+          "type": "明确",
+          "expect": [
+            "get_weather"
+          ],
+          "got": [
+            "get_aqi",
+            "get_weather",
+            "get_historical_weather",
+            "get_sunrise_sunset",
+            "compare_weather"
+          ],
+          "tokens": 655,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_weather"
+          ],
+          "missed": [],
+          "extra": [
+            "compare_weather",
+            "get_aqi",
+            "get_historical_weather",
+            "get_sunrise_sunset"
+          ]
+        },
+        {
+          "q": "上海空气质量如何",
+          "type": "明确",
+          "expect": [
+            "get_aqi"
+          ],
+          "got": [
+            "get_weather",
+            "get_aqi",
+            "compare_weather"
+          ],
+          "tokens": 382,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_aqi"
+          ],
+          "missed": [],
+          "extra": [
+            "compare_weather",
+            "get_weather"
+          ]
+        },
+        {
+          "q": "读一下 config.json 的内容",
+          "type": "明确",
+          "expect": [
+            "read_file"
+          ],
+          "got": [
+            "read_file",
+            "extract_json",
+            "format_json",
+            "search_file",
+            "write_file"
+          ],
+          "tokens": 719,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "read_file"
+          ],
+          "missed": [],
+          "extra": [
+            "extract_json",
+            "format_json",
+            "search_file",
+            "write_file"
+          ]
+        },
+        {
+          "q": "找一下所有 py 文件",
+          "type": "明确",
+          "expect": [
+            "search_file"
+          ],
+          "got": [
+            "search_file",
+            "export_csv",
+            "copy_file",
+            "get_doc",
+            "grep_content"
+          ],
+          "tokens": 745,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "search_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file",
+            "export_csv",
+            "get_doc",
+            "grep_content"
+          ]
+        },
+        {
+          "q": "这个数据库里有哪些表",
+          "type": "明确",
+          "expect": [
+            "list_tables"
+          ],
+          "got": [
+            "list_tables",
+            "db_size",
+            "describe_table",
+            "count_rows",
+            "sql_query"
+          ],
+          "tokens": 671,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "list_tables"
+          ],
+          "missed": [],
+          "extra": [
+            "count_rows",
+            "db_size",
+            "describe_table",
+            "sql_query"
+          ]
+        },
+        {
+          "q": "查一下 users 表有多少条记录",
+          "type": "明确",
+          "expect": [
+            "sql_query",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "sql_query",
+            "describe_table",
+            "list_tables",
+            "export_csv"
+          ],
+          "tokens": 685,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "count_rows",
+            "sql_query"
+          ],
+          "missed": [],
+          "extra": [
+            "describe_table",
+            "export_csv",
+            "list_tables"
+          ]
+        },
+        {
+          "q": "搜一下最近的 AI 新闻",
+          "type": "明确",
+          "expect": [
+            "web_search"
+          ],
+          "got": [
+            "web_search"
+          ],
+          "tokens": 170,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "web_search"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "把这段话翻译成英文",
+          "type": "明确",
+          "expect": [
+            "translate"
+          ],
+          "got": [
+            "translate"
+          ],
+          "tokens": 140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "translate"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "读取 data.csv，统计里面有多少行",
+          "type": "多工具",
+          "expect": [
+            "read_file",
+            "text_stats",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "export_csv",
+            "sql_query",
+            "db_size",
+            "text_stats"
+          ],
+          "tokens": 676,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "count_rows",
+            "text_stats"
+          ],
+          "missed": [
+            "read_file"
+          ],
+          "extra": [
+            "db_size",
+            "export_csv",
+            "sql_query"
+          ]
+        },
+        {
+          "q": "查一下服务器内存还剩多少，然后告诉我现在几点",
+          "type": "多工具",
+          "expect": [
+            "get_memory_info",
+            "get_time"
+          ],
+          "got": [
+            "get_memory_info",
+            "get_disk_info",
+            "get_cpu_info",
+            "get_network_info",
+            "db_size"
+          ],
+          "tokens": 480,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "get_memory_info"
+          ],
+          "missed": [
+            "get_time"
+          ],
+          "extra": [
+            "db_size",
+            "get_cpu_info",
+            "get_disk_info",
+            "get_network_info"
+          ]
+        },
+        {
+          "q": "把这个 JSON 格式化一下，然后保存到文件",
+          "type": "多工具",
+          "expect": [
+            "format_json",
+            "write_file"
+          ],
+          "got": [
+            "copy_file",
+            "format_json",
+            "write_file",
+            "export_csv",
+            "format_python"
+          ],
+          "tokens": 656,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "format_json",
+            "write_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file",
+            "export_csv",
+            "format_python"
+          ]
+        },
+        {
+          "q": "搜索一下所有含 TODO 的文件，把结果写进 report.txt",
+          "type": "多工具",
+          "expect": [
+            "grep_content",
+            "write_file"
+          ],
+          "got": [
+            "export_csv",
+            "write_file",
+            "copy_file",
+            "import_csv",
+            "get_doc"
+          ],
+          "tokens": 652,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "write_file"
+          ],
+          "missed": [
+            "grep_content"
+          ],
+          "extra": [
+            "copy_file",
+            "export_csv",
+            "get_doc",
+            "import_csv"
+          ]
+        },
+        {
+          "q": "你好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "你是谁",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "谢谢，今天聊得挺开心",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "今天心情不太好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        }
+      ]
+    },
+    {
+      "name": "检索 Top-10",
+      "hit_rate": 100.0,
+      "full_hit_rate": 70.0,
+      "false_pos": 0,
+      "avg_tokens": 632.0,
+      "results": [
+        {
+          "q": "帮我算一下 17 乘 23 等于多少",
+          "type": "明确",
+          "expect": [
+            "calculator"
+          ],
+          "got": [
+            "calculator"
+          ],
+          "tokens": 132,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "calculator"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "5 公里等于多少米",
+          "type": "明确",
+          "expect": [
+            "unit_convert"
+          ],
+          "got": [
+            "unit_convert"
+          ],
+          "tokens": 192,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "unit_convert"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "现在几点了",
+          "type": "明确",
+          "expect": [
+            "get_time"
+          ],
+          "got": [
+            "get_time",
+            "date_diff"
+          ],
+          "tokens": 222,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_time"
+          ],
+          "missed": [],
+          "extra": [
+            "date_diff"
+          ]
+        },
+        {
+          "q": "2024年1月1日到今天过了多少天",
+          "type": "明确",
+          "expect": [
+            "date_diff"
+          ],
+          "got": [
+            "date_diff",
+            "lunar_date",
+            "date_add",
+            "get_time",
+            "is_weekend",
+            "count_business_days",
+            "get_historical_weather"
+          ],
+          "tokens": 902,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "date_diff"
+          ],
+          "missed": [],
+          "extra": [
+            "count_business_days",
+            "date_add",
+            "get_historical_weather",
+            "get_time",
+            "is_weekend",
+            "lunar_date"
+          ]
+        },
+        {
+          "q": "北京今天天气怎么样",
+          "type": "明确",
+          "expect": [
+            "get_weather"
+          ],
+          "got": [
+            "get_aqi",
+            "get_weather",
+            "get_historical_weather",
+            "get_sunrise_sunset",
+            "compare_weather",
+            "get_forecast"
+          ],
+          "tokens": 794,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_weather"
+          ],
+          "missed": [],
+          "extra": [
+            "compare_weather",
+            "get_aqi",
+            "get_forecast",
+            "get_historical_weather",
+            "get_sunrise_sunset"
+          ]
+        },
+        {
+          "q": "上海空气质量如何",
+          "type": "明确",
+          "expect": [
+            "get_aqi"
+          ],
+          "got": [
+            "get_weather",
+            "get_aqi",
+            "compare_weather"
+          ],
+          "tokens": 382,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_aqi"
+          ],
+          "missed": [],
+          "extra": [
+            "compare_weather",
+            "get_weather"
+          ]
+        },
+        {
+          "q": "读一下 config.json 的内容",
+          "type": "明确",
+          "expect": [
+            "read_file"
+          ],
+          "got": [
+            "read_file",
+            "extract_json",
+            "format_json",
+            "search_file",
+            "write_file",
+            "lint_python",
+            "run_javascript",
+            "git_status",
+            "file_info",
+            "read_email"
+          ],
+          "tokens": 1268,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "read_file"
+          ],
+          "missed": [],
+          "extra": [
+            "extract_json",
+            "file_info",
+            "format_json",
+            "git_status",
+            "lint_python",
+            "read_email",
+            "run_javascript",
+            "search_file",
+            "write_file"
+          ]
+        },
+        {
+          "q": "找一下所有 py 文件",
+          "type": "明确",
+          "expect": [
+            "search_file"
+          ],
+          "got": [
+            "search_file",
+            "export_csv",
+            "copy_file",
+            "get_doc",
+            "grep_content"
+          ],
+          "tokens": 745,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "search_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file",
+            "export_csv",
+            "get_doc",
+            "grep_content"
+          ]
+        },
+        {
+          "q": "这个数据库里有哪些表",
+          "type": "明确",
+          "expect": [
+            "list_tables"
+          ],
+          "got": [
+            "list_tables",
+            "db_size",
+            "describe_table",
+            "count_rows",
+            "sql_query",
+            "import_csv",
+            "list_docs",
+            "export_csv",
+            "update_doc",
+            "get_memory_info"
+          ],
+          "tokens": 1268,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "list_tables"
+          ],
+          "missed": [],
+          "extra": [
+            "count_rows",
+            "db_size",
+            "describe_table",
+            "export_csv",
+            "get_memory_info",
+            "import_csv",
+            "list_docs",
+            "sql_query",
+            "update_doc"
+          ]
+        },
+        {
+          "q": "查一下 users 表有多少条记录",
+          "type": "明确",
+          "expect": [
+            "sql_query",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "sql_query",
+            "describe_table",
+            "list_tables",
+            "export_csv",
+            "db_size",
+            "dns_lookup",
+            "list_dir",
+            "get_memory_info",
+            "get_cpu_info"
+          ],
+          "tokens": 1232,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "count_rows",
+            "sql_query"
+          ],
+          "missed": [],
+          "extra": [
+            "db_size",
+            "describe_table",
+            "dns_lookup",
+            "export_csv",
+            "get_cpu_info",
+            "get_memory_info",
+            "list_dir",
+            "list_tables"
+          ]
+        },
+        {
+          "q": "搜一下最近的 AI 新闻",
+          "type": "明确",
+          "expect": [
+            "web_search"
+          ],
+          "got": [
+            "web_search"
+          ],
+          "tokens": 170,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "web_search"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "把这段话翻译成英文",
+          "type": "明确",
+          "expect": [
+            "translate"
+          ],
+          "got": [
+            "translate"
+          ],
+          "tokens": 140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "translate"
+          ],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "读取 data.csv，统计里面有多少行",
+          "type": "多工具",
+          "expect": [
+            "read_file",
+            "text_stats",
+            "count_rows"
+          ],
+          "got": [
+            "count_rows",
+            "export_csv",
+            "sql_query",
+            "db_size",
+            "text_stats",
+            "import_csv",
+            "explain_query",
+            "describe_table",
+            "lint_python",
+            "statistics"
+          ],
+          "tokens": 1285,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "count_rows",
+            "text_stats"
+          ],
+          "missed": [
+            "read_file"
+          ],
+          "extra": [
+            "db_size",
+            "describe_table",
+            "explain_query",
+            "export_csv",
+            "import_csv",
+            "lint_python",
+            "sql_query",
+            "statistics"
+          ]
+        },
+        {
+          "q": "查一下服务器内存还剩多少，然后告诉我现在几点",
+          "type": "多工具",
+          "expect": [
+            "get_memory_info",
+            "get_time"
+          ],
+          "got": [
+            "get_memory_info",
+            "get_disk_info",
+            "get_cpu_info",
+            "get_network_info",
+            "db_size",
+            "get_time",
+            "count_rows",
+            "percentage",
+            "timer_set",
+            "count_business_days"
+          ],
+          "tokens": 1140,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "get_memory_info",
+            "get_time"
+          ],
+          "missed": [],
+          "extra": [
+            "count_business_days",
+            "count_rows",
+            "db_size",
+            "get_cpu_info",
+            "get_disk_info",
+            "get_network_info",
+            "percentage",
+            "timer_set"
+          ]
+        },
+        {
+          "q": "把这个 JSON 格式化一下，然后保存到文件",
+          "type": "多工具",
+          "expect": [
+            "format_json",
+            "write_file"
+          ],
+          "got": [
+            "copy_file",
+            "format_json",
+            "write_file",
+            "export_csv",
+            "format_python",
+            "search_file",
+            "delete_file",
+            "markdown_to_text",
+            "regex_replace",
+            "read_file"
+          ],
+          "tokens": 1414,
+          "hit": true,
+          "full_hit": true,
+          "false_pos": false,
+          "matched": [
+            "format_json",
+            "write_file"
+          ],
+          "missed": [],
+          "extra": [
+            "copy_file",
+            "delete_file",
+            "export_csv",
+            "format_python",
+            "markdown_to_text",
+            "read_file",
+            "regex_replace",
+            "search_file"
+          ]
+        },
+        {
+          "q": "搜索一下所有含 TODO 的文件，把结果写进 report.txt",
+          "type": "多工具",
+          "expect": [
+            "grep_content",
+            "write_file"
+          ],
+          "got": [
+            "export_csv",
+            "write_file",
+            "copy_file",
+            "import_csv",
+            "get_doc",
+            "delete_file",
+            "list_dir",
+            "read_file",
+            "search_file",
+            "update_doc"
+          ],
+          "tokens": 1357,
+          "hit": true,
+          "full_hit": false,
+          "false_pos": false,
+          "matched": [
+            "write_file"
+          ],
+          "missed": [
+            "grep_content"
+          ],
+          "extra": [
+            "copy_file",
+            "delete_file",
+            "export_csv",
+            "get_doc",
+            "import_csv",
+            "list_dir",
+            "read_file",
+            "search_file",
+            "update_doc"
+          ]
+        },
+        {
+          "q": "你好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "你是谁",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "谢谢，今天聊得挺开心",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
+          "matched": [],
+          "missed": [],
+          "extra": []
+        },
+        {
+          "q": "今天心情不太好",
+          "type": "闲聊",
+          "expect": [],
+          "got": [],
+          "tokens": 0,
+          "hit": true,
+          "false_pos": false,
           "matched": [],
           "missed": [],
           "extra": []

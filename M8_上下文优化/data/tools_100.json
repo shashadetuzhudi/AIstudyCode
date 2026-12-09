@@ -793,7 +793,7 @@
     "type": "function",
     "function": {
       "name": "web_search",
-      "description": "用搜索引擎搜索关键词，返回结果列表。适用：「搜一下某个话题的最新消息」。不适用：抓取具体网页（用 fetch_url）。",
+      "description": "用搜索引擎在网上搜索信息，返回搜索结果列表。适用：搜新闻、搜资讯、搜最新消息、搜某个话题的公开信息、「搜一下最近的 AI 新闻」「查一下某事件的最新进展」。不适用：抓取具体网页正文（用 fetch_url）、检索内部知识库（用 search_knowledge）。",
       "parameters": {
         "type": "object",
         "properties": {

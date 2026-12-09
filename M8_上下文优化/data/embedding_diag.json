@@ -1,0 +1,86 @@
+[
+  {
+    "model": "bge-small",
+    "k_stats": {
+      "1": {
+        "hit": 87,
+        "fp": 100
+      },
+      "3": {
+        "hit": 100,
+        "fp": 100
+      },
+      "5": {
+        "hit": 100,
+        "fp": 100
+      },
+      "10": {
+        "hit": 100,
+        "fp": 100
+      }
+    },
+    "use_min": 0.511,
+    "use_median": 0.606,
+    "chat_max": 0.473,
+    "chat_median": 0.4,
+    "gap": 0.038,
+    "feasible": true,
+    "dim": 512
+  },
+  {
+    "model": "bge-m3",
+    "k_stats": {
+      "1": {
+        "hit": 93,
+        "fp": 100
+      },
+      "3": {
+        "hit": 100,
+        "fp": 100
+      },
+      "5": {
+        "hit": 100,
+        "fp": 100
+      },
+      "10": {
+        "hit": 100,
+        "fp": 100
+      }
+    },
+    "use_min": 0.431,
+    "use_median": 0.644,
+    "chat_max": 0.53,
+    "chat_median": 0.496,
+    "gap": -0.099,
+    "feasible": false,
+    "dim": 1024
+  },
+  {
+    "model": "qwen3",
+    "k_stats": {
+      "1": {
+        "hit": 100,
+        "fp": 100
+      },
+      "3": {
+        "hit": 100,
+        "fp": 100
+      },
+      "5": {
+        "hit": 100,
+        "fp": 100
+      },
+      "10": {
+        "hit": 100,
+        "fp": 100
+      }
+    },
+    "use_min": 0.431,
+    "use_median": 0.564,
+    "chat_max": 0.445,
+    "chat_median": 0.384,
+    "gap": -0.014,
+    "feasible": false,
+    "dim": 1024
+  }
+]
