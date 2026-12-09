@@ -1,0 +1,99 @@
+{
+  "experiment": "exp3_health_check",
+  "provider": "dashscope",
+  "model": "qwen4-max",
+  "started": "2026-12-09 22:38:56",
+  "elapsed_seconds": 9.9,
+  "results": [
+    {
+      "label": "F0 正常配置",
+      "overrides": {},
+      "level": 3,
+      "healthy": true,
+      "expected_level": 3,
+      "passed": true,
+      "network": {
+        "ok": true,
+        "detail": "token-plan.maas.qianwenaiapi.com:443 可达",
+        "ms": 175.0
+      },
+      "auth": {
+        "ok": true,
+        "detail": "认证通过",
+        "status": 200,
+        "ms": 1371.0
+      },
+      "inference": {
+        "ok": true,
+        "detail": "推理正常（content 1 字符）",
+        "content": "好",
+        "kind": "content",
+        "ms": 1721.0
+      }
+    },
+    {
+      "label": "F1 错误 api_key",
+      "overrides": {
+        "api_key": "***"
+      },
+      "level": 1,
+      "healthy": false,
+      "expected_level": 1,
+      "passed": true,
+      "network": {
+        "ok": true,
+        "detail": "token-plan.maas.qianwenaiapi.com:443 可达",
+        "ms": 79.6
+      },
+      "auth": {
+        "ok": false,
+        "detail": "认证失败（401）—— api_key 无效或过期",
+        "status": 401,
+        "ms": 211.5
+      },
+      "inference": null
+    },
+    {
+      "label": "F2 不存在的模型",
+      "overrides": {
+        "model": "model-that-does-not-exist-xxx"
+      },
+      "level": 1,
+      "healthy": false,
+      "expected_level": 2,
+      "passed": true,
+      "network": {
+        "ok": true,
+        "detail": "token-plan.maas.qianwenaiapi.com:443 可达",
+        "ms": 52.0
+      },
+      "auth": {
+        "ok": false,
+        "detail": "请求错误（404）：{\"error\":{\"message\":\"Model not exist.\",\"id\":\"f125560c-cc44-98ce-8e5c-9c6bb3bbe647\",\"type\":\"invalid_r",
+        "status": 404,
+        "ms": 235.0
+      },
+      "inference": null
+    },
+    {
+      "label": "F3 空 base_url 主机",
+      "overrides": {
+        "base_url": "https://localhost:1/v1"
+      },
+      "level": 0,
+      "healthy": false,
+      "expected_level": 0,
+      "passed": true,
+      "network": {
+        "ok": false,
+        "detail": "localhost:1 不可达：[WinError 10061] 由于目标计算机积极拒绝，无法连接。",
+        "ms": 4075.7
+      },
+      "auth": null,
+      "inference": null
+    }
+  ],
+  "scenario_count": 4,
+  "_run_dir": "<PROJECT_ROOT>/M10_生产化\\结果\\runs\\20261209_223856_exp3_health_check_dashscope",
+  "_log_file": "<PROJECT_ROOT>/M10_生产化\\结果\\runs\\20261209_223856_exp3_health_check_dashscope\\run.log"
+}

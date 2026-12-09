@@ -1,0 +1,57 @@
+{
+  "experiment": "exp4_fallback",
+  "provider": "dashscope",
+  "model": "qwen4-max",
+  "started": "2026-12-09 22:32:50",
+  "elapsed_seconds": 11.8,
+  "results": [
+    {
+      "scenario": "normal",
+      "success": true,
+      "level": 0,
+      "label": "主",
+      "fell_back": false,
+      "expect_fell_back": false,
+      "correct": true
+    },
+    {
+      "scenario": "model_not_found",
+      "success": true,
+      "level": 1,
+      "label": "备(真)",
+      "fell_back": true,
+      "expect_fell_back": true,
+      "correct": true
+    },
+    {
+      "scenario": "auth_error",
+      "success": false,
+      "error_type": "AuthError",
+      "correct": true,
+      "note": "正确拦住，没有降级"
+    },
+    {
+      "scenario": "quality",
+      "results": [
+        {
+          "q": "《葬送的芙莉莲》是哪家动画公司制作的",
+          "answer": "The user asks in Chinese: \"Frieren: Beyond Journey's End (葬送的芙莉莲) — which animation studio produced it?\"\n\nAnswer: Madhouse (マッドハウス). Season 1 aired September 2023 – March 2024, directed by Saitō Keiichirō (斎藤圭一郎), produced by Madhouse. Season 2 announced, also Madhouse, scheduled for January 2026 (I",
+          "score": 100
+        },
+        {
+          "q": "17 乘 23 等于多少",
+          "answer": "17 × 23 = **391**\n\n计算过程:\n- 17 × 20 = 340\n- 17 × 3 = 51\n- 340 + 51 = 391",
+          "score": 100
+        },
+        {
+          "q": "什么是SQL注入，用一句话说明",
+          "answer": "SQL注入是指攻击者通过在输入中插入恶意SQL代码，使应用程序将其当作数据库查询的一部分执行，从而非法读取、篡改或删除数据的一种攻击方式。",
+          "score": 100
+        }
+      ],
+      "avg_score": 100.0,
+      "correct": true
+    }
+  ],
+  "scenarios": 4
+}

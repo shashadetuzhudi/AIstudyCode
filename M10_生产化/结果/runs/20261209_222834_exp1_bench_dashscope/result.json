@@ -1,0 +1,51 @@
+{
+  "experiment": "exp1_bench_concurrency",
+  "provider": "dashscope",
+  "model": "qwen4-max",
+  "started": "2026-12-09 22:28:34",
+  "elapsed_seconds": 5.9,
+  "results": [
+    {
+      "total": 5,
+      "success": 5,
+      "failed": 0,
+      "success_rate": 100.0,
+      "duration_sec": 5.9,
+      "qps": 0.85,
+      "ttft": {
+        "p50": 1.83,
+        "p95": 2.02,
+        "p99": 2.02,
+        "avg": 1.82,
+        "min": 1.6,
+        "max": 2.02,
+        "n": 5
+      },
+      "e2e": {
+        "p50": 1.83,
+        "p95": 2.02,
+        "p99": 2.02,
+        "avg": 1.82,
+        "min": 1.6,
+        "max": 2.02,
+        "n": 5
+      },
+      "errors": {},
+      "by_provider": {
+        "dashscope": {
+          "success": 5,
+          "failed": 0,
+          "avg_ttft": 1.82
+        }
+      },
+      "by_level": {},
+      "concurrency": 2,
+      "total_time": 5.86
+    }
+  ],
+  "levels": [
+    2
+  ],
+  "requests_per_level": 5,
+  "max_tokens": 50
+}
